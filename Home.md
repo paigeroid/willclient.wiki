@@ -105,7 +105,7 @@ console.log(client.commandList);
 ```
 ### Ugly Documentation
 
-#### Client.login() :: `None`
+#### Client.login() : `None`
 login with a token<br>
 takes a token as a string
 ```js
