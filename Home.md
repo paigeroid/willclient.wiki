@@ -1,3 +1,4 @@
+# Discord.PS Documentation
 ## Setting Up
 #### **== Discord.JS Client ==**
 Discord.PS is built off of Discord.JS so for it to work you need Discord.JS.
