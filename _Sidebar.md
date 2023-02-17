@@ -1,5 +1,6 @@
 # Discord.PS Docs
-### [Home](https://github.com/nuttmegg/discord.ps/wiki)
+### Info
+- [Home](https://github.com/nuttmegg/discord.ps/wiki)
 ### Introductions
 - [Installation & Setup](https://github.com/nuttmegg/discord.ps/wiki/Installation-and-Setup)
 - [Commands](https://github.com/nuttmegg/discord.ps/wiki/Commands)
