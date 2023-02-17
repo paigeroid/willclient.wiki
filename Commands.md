@@ -4,14 +4,20 @@
 </div>
 
 # Run Down
-Commands are prefix commands that are stored in an array inside the PSClient they're a lot simpler to set up compared to discord.js and have a variety of features like cooldowns arguments etc
+Commands are prefix commands that are stored in an array inside the PSClient they're a lot simpler to set up compared to Discord.JS and have a variety of features like cooldowns arguments etc
 <br><br>
 
 # Creating Commands
 Commands have a pretty basic setup only requiring a name to be created although they have optional aliases and cooldowns.
 
-In this example let's compare discord.js and discord.ps prefix commands by creating a command called ping then telling it what to do when run<br>
+In this example let's make a command called "ping" then tell it what to do when it's run<br>
 Let's say that you made your prefix "!" if someone were to say "!ping" in chat the bot would reply with "pong!"
+```js
+PSClient.command( {name: "ping"}, (ctx) => {
+	ctx.reply("pong!");
+});
+```
+Now let's compare that to Discord.JS prefix commands:
 ```js
 // discord.js
 Client.on("messageCreate", (ctx) => {
@@ -20,12 +26,6 @@ Client.on("messageCreate", (ctx) => {
 	if (ctx.content.split(" ")[0] == "!ping") {
 		ctx.reply("pong!");
 	}
-});
-
-
-// discord.ps
-PSClient.command( {name: "ping"}, (ctx) => {
-	ctx.reply("pong!");
 });
 ```
 (If you ever need it the way to access commands is through PSClient.commandList)
@@ -41,7 +41,7 @@ When a command is run it returns ctx or context and cmd or command<br>
 Arguments are an array of things given after the command<br>
 For this example let's make a !say command, if the message is "!say arguments are a thing!" you can use that in your command like this:
 ```js
-psc.command( {name: "say"}, (ctx, cmd) => {
+PSClient.command( {name: "say"}, (ctx, cmd) => {
 	console.log(cmd.args[0]); // "arguments"
 	console.log(cmd.args[1]); // "are"
 	console.log(cmd.args[cmd.args.length-1]); // "thing!"
