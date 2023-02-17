@@ -9,7 +9,7 @@ For a full list of events go [here](https://github.com/nuttmegg/discord.ps/blob/
 
 <br>
 
-# Event listening
+# Event Listening
 Events while working differently are cross compatible with Discord.JS' Client.on() function the only main difference is the fact that Discord.PS has custom events.<br><br>
 
 In this example it logs the bot's tag (user#6868) when the bot is run
