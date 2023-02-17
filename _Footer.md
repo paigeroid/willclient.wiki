@@ -1,3 +1,4 @@
+---
 ### Examples
 For a look at some examples check out the [examples folder](https://github.com/TheFlameZEternal/Discord.PS/tree/main/examples)<br>
 
@@ -9,3 +10,5 @@ For a look into the development check out the [index.js file](https://github.com
 
 ### Lists
 If you want to see custom things like events, permissions, and colors you can check out the [lists folder](https://github.com/nuttmegg/discord.ps/tree/main/lists) to see them all
+
+<br>
