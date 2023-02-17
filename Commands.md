@@ -78,7 +78,7 @@ PSClient.command( {name: "avatar", aliases: ["av"], cooldown: "1s"}, (ctx, cmd) 
 });
 ```
 for more info on things like time you can check out the page on time [here](https://github.com/nuttmegg/discord.ps/wiki/Time)
-<br>
+<br><br>
 
 # Command Related Functions
 ### PSClient.command
