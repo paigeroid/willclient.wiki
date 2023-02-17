@@ -10,3 +10,5 @@
 - [Buttons](https://github.com/nuttmegg/discord.ps/wiki/Buttons)
 - [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)
 - [Action Rows](https://github.com/nuttmegg/discord.ps/wiki/Action-Rows)
+### Times
+- [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)
