@@ -4,7 +4,8 @@
 </div>
 
 # Run Down
-Embeds in Discord.PS function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier
+Embeds in Discord.PS function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier<br>
+For more info on embeds and how they're formatted check out [this](https://discordjs.guide/popular-topics/embeds.html#embed-preview)
 <br><br>
 
 # Creating Embeds
