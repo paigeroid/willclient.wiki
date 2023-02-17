@@ -6,3 +6,4 @@
 ### Message Components
 - [Embeds](https://github.com/nuttmegg/discord.ps/wiki/Embeds)
 - [Buttons](https://github.com/nuttmegg/discord.ps/wiki/Buttons)
+- [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)
