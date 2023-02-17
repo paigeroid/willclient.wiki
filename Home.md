@@ -3,4 +3,3 @@
 	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation%20logo.png">
 </div>
 
-# Be back soon!
