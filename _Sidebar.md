@@ -10,6 +10,12 @@
 - [Buttons](https://github.com/nuttmegg/discord.ps/wiki/Buttons)
 - [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)
 - [Action Rows](https://github.com/nuttmegg/discord.ps/wiki/Action-Rows)
+### Fetches
+- [What is Fetching?](https://github.com/nuttmegg/discord.ps/wiki/What-is-Fetching)
+- [Fetching Users](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Users)
+- [Fetching Channels](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Channels)
+- [Fetching Roles](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Roles)
+- [Fetching Guilds](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Guilds)
 ### Miscellaneous
 - [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)
 - [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)
