@@ -37,7 +37,7 @@ let user = await PSClient.fetchGuildUser(user, guild);
 
 ### PSClient.fetchGuildUser
 - **Description:** Fetches the info for a user using the guild
-- **Setup:** PSClient.fetchGuildUser(user, ?guild)
+- **Setup:** await PSClient.fetchGuildUser(user, ?guild)
 - **Aliases:** fetchGuildMember
 - **Returns:** `Guild User`
 <br>
