@@ -9,20 +9,15 @@ If the user does not exist it returns null
 <br><br>
 
 # Fetching Cache Users
-Cache user fetching is called with PSClient.fetchUser() and it uses the bot's user cache to return the user's info<br>
-It also has an optional guild value if you wish to use it and it defaults to ctx.guild
+Cache user fetching is called with PSClient.fetchUser() and it uses the bot's user cache to return the user's info
 ```js
 let user = PSClient.fetchUser(user);
-
-// or for guild
-
-let user = PSClient.fetchUser(user, guild);
 ```
 <br>
 
 # Fetching Guild Users
 Guild user fetching is called with PSClient.fetchGuildUser() and it uses the guild to return the user's info<br>
-It as well has an optional guild value if you wish to use it and it also defaulting to ctx.guild
+It also has an optional guild value if you wish to use it and it defaults to ctx.guild
 ```js
 let user = await PSClient.fetchGuildUser(user);
 
@@ -35,7 +30,7 @@ let user = await PSClient.fetchGuildUser(user, guild);
 # Fetch User Related Functions
 ### PSClient.fetchUser
 - **Description:** Fetches the info for a user using the bot's cache
-- **Setup:** PSClient.fetchUser(user, ?guild)
+- **Setup:** PSClient.fetchUser(user)
 - **Aliases:** fetchMember
 - **Returns:** `User`
 <br>
