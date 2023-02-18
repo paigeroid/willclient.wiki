@@ -24,7 +24,7 @@ let role = await PSClient.fetchRole(role, guild);
 # Fetch Role Related Functions
 ### PSClient.fetchRole
 - **Description:** Fetches the info for a role using the guild
-- **Setup:** PSClient.fetchRole(role, ?guild)
+- **Setup:** await PSClient.fetchRole(role, ?guild)
 - **Aliases:** fetchGuildRole
 - **Returns:** `Guild Role`
 <br>
