@@ -37,6 +37,6 @@ let channel = await PSClient.fetchGuildChannel(channel, guild);
 
 ### PSClient.fetchGuildChannel
 - **Description:** Fetches the info for a channel using the guild
-- **Setup:** PSClient.fetchGuildChannel(channel, ?guild)
+- **Setup:** await PSClient.fetchGuildChannel(channel, ?guild)
 - **Returns:** `Guild Channel`
 <br>
