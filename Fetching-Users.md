@@ -4,7 +4,7 @@
 </div>
 
 # Run Down
-Fetching users is taking an id (500714808912642048) or a mention (@user or <@500714808912642048>) and returning the user's info<br>
+Fetching users is taking an id or a mention (@user or <@id>) and returning the user's info<br>
 If the user does not exist it returns null
 <br><br>
 
