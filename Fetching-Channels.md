@@ -10,19 +10,14 @@ If the channel does not exist it returns null
 
 # Fetching Cache Channels
 Cache channel fetching is called with PSClient.fetchChannel() and it uses the bot's channel cache to return the channel's info<br>
-It also has an optional guild value if you wish to use it and it defaults to ctx.guild
 ```js
 let channel = PSClient.fetchChannel(channel);
-
-// or for guild
-
-let channel = PSClient.fetchChannel(channel, guild);
 ```
 <br>
 
 # Fetching Guild Channels
 Guild channel fetching is called with PSClient.fetchGuildChannel() and it uses the guild to return the channel's info<br>
-It as well has an optional guild value if you wish to use it and it also defaulting to ctx.guild
+It also has an optional guild value if you wish to use it and it defaults to ctx.guild
 ```js
 let channel = await PSClient.fetchGuildChannel(channel);
 
@@ -36,7 +31,7 @@ let channel = await PSClient.fetchGuildChannel(channel, guild);
 # Fetch Channel Related Functions
 ### PSClient.fetchChannel
 - **Description:** Fetches the info for a channel using the bot's cache
-- **Setup:** PSClient.fetchChannel(channel, ?guild)
+- **Setup:** PSClient.fetchChannel(channel)
 - **Returns:** `Channel`
 <br>
 
