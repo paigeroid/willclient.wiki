@@ -61,7 +61,7 @@ Let's say we want to make a message say the relative time from when the message 
 Alternatively let's say we want to make a message that says the relative time from from a set date like 11/28/2018 to now, we can do that with this:
 ```js
 {
-    timestamp: PSClient.time.set.relative("11/28/2018");
+    timestamp: PSClient.time.set.relative("11/28/2018")
 }
 ```
 <br>
