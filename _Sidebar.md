@@ -31,6 +31,11 @@
 - [Emojis](https://github.com/nuttmegg/discord.ps/wiki/Guild-Emojis)
 - [Stickers](https://github.com/nuttmegg/discord.ps/wiki/Guild-Stickers)
 
+### Channel
+- [Permissions](https://github.com/nuttmegg/discord.ps/wiki/Channel-Permissions)
+- [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Channel-Moderation)
+- [Slowmode](https://github.com/nuttmegg/discord.ps/wiki/Slowmode)
+
 ### Miscellaneous
 - [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)
 - [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)
