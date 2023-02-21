@@ -4,7 +4,7 @@
 </div>
 
 # Run Down
-Discord.PS has built in channel moderation commands such as purge, lock, and unlock
+Discord.PS has built in channel moderation functions such as purge, lock, and unlock
 <br><br>
 
 # Purge
