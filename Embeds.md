@@ -23,7 +23,7 @@ If you want a full list of the colors you can look [here](https://github.com/nut
 For this example let's say we want to make the embed color blurple
 ```js
 {
-	// it can be either of these
+	// it can be any of these
 	color: psc.colors.blurple
 	color: "#7289da"
 	color: 0x7289da
