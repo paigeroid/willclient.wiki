@@ -1,6 +1,6 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation%20logo.png">
+	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
