@@ -1,7 +1,7 @@
 # Discord.PS Docs
 ### [Home](https://github.com/nuttmegg/discord.ps/wiki)
 
-> ### Introduction
+> ### <u>Introduction</u>
 > [Installation & Setup](https://github.com/nuttmegg/discord.ps/wiki/Installation-and-Setup)<br>
 > [Commands](https://github.com/nuttmegg/discord.ps/wiki/Commands)<br>
 > [Events](https://github.com/nuttmegg/discord.ps/wiki/Events)<br>
