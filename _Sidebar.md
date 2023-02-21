@@ -1,46 +1,46 @@
 # Discord.PS Docs
 ### [Home](https://github.com/nuttmegg/discord.ps/wiki)
 
-### Introductions
-> [Installation & Setup](https://github.com/nuttmegg/discord.ps/wiki/Installation-and-Setup)<br>
-> [Commands](https://github.com/nuttmegg/discord.ps/wiki/Commands)<br>
-> [Events](https://github.com/nuttmegg/discord.ps/wiki/Events)<br>
+> ### Introductions
+>> [Installation & Setup](https://github.com/nuttmegg/discord.ps/wiki/Installation-and-Setup)<br>
+>> [Commands](https://github.com/nuttmegg/discord.ps/wiki/Commands)<br>
+>> [Events](https://github.com/nuttmegg/discord.ps/wiki/Events)<br>
 
-### Message Components
-> [Basics](https://github.com/nuttmegg/discord.ps/wiki/Component-Basics)<br>
-> [Embeds](https://github.com/nuttmegg/discord.ps/wiki/Embeds)<br>
-> [Buttons](https://github.com/nuttmegg/discord.ps/wiki/Buttons)<br>
-> [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)<br>
-> [Action Rows](https://github.com/nuttmegg/discord.ps/wiki/Action-Rows)<br>
+> ### Message Components
+>> [Basics](https://github.com/nuttmegg/discord.ps/wiki/Component-Basics)<br>
+>> [Embeds](https://github.com/nuttmegg/discord.ps/wiki/Embeds)<br>
+>> [Buttons](https://github.com/nuttmegg/discord.ps/wiki/Buttons)<br>
+>> [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)<br>
+>> [Action Rows](https://github.com/nuttmegg/discord.ps/wiki/Action-Rows)<br>
 
-### Fetches
+> ### Fetches
 > [Fetching Users](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Users)<br>
 > [Fetching Channels](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Channels)<br>
 > [Fetching Roles](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Roles)<br>
 > [Fetching Guilds](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Guilds)<br>
 
-### Voice
+> ### Voice
 > [Joining and Leaving](https://github.com/nuttmegg/discord.ps/wiki/Joining-and-Leaving)<br>
 > [Finding Users](https://github.com/nuttmegg/discord.ps/wiki/Finding-Users)<br>
 > [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Voice-Moderation)<br>
 
-### Guild
+> ### Guild
 > [Members](https://github.com/nuttmegg/discord.ps/wiki/Guild-Members)<br>
 > [Channels](https://github.com/nuttmegg/discord.ps/wiki/Guild-Channels)<br>
 > [Roles](https://github.com/nuttmegg/discord.ps/wiki/Guild-Roles)<br>
 > [Emojis](https://github.com/nuttmegg/discord.ps/wiki/Guild-Emojis)<br>
 > [Stickers](https://github.com/nuttmegg/discord.ps/wiki/Guild-Stickers)<br>
 
-### Channel
+> ### Channel
 > [Permissions](https://github.com/nuttmegg/discord.ps/wiki/Channel-Permissions)<br>
 > [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Channel-Moderation)<br>
 > [Slowmode](https://github.com/nuttmegg/discord.ps/wiki/Channel-Slowmode)<br>
 
-### User
+> ### User
 > [Permissions](https://github.com/nuttmegg/discord.ps/wiki/User-Permissions)<br>
 > [Avatar](https://github.com/nuttmegg/discord.ps/wiki/User-Avatar)<br>
 > [Roles](https://github.com/nuttmegg/discord.ps/wiki/User-Roles)<br>
 
-### Miscellaneous
+> ### Miscellaneous
 > [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)<br>
 > [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)<br>
