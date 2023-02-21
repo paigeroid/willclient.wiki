@@ -23,7 +23,7 @@ Now let's compare that to Discord.JS prefix commands:
 Client.on("messageCreate", (ctx) => {
 	if (!ctx.content.startsWith(prefix) || ctx.content.endsWith(prefix) && ctx.content.startsWith(prefix)) return;
 
-	if (ctx.content.split(" ")[0] == `${prefix}ping`) {
+	if (ctx.content.split(" ")[0].toLowerCase() == `${prefix}ping`) {
 		ctx.reply("pong!");
 	}
 });
