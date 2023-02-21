@@ -7,11 +7,11 @@
 > [Events](https://github.com/nuttmegg/discord.ps/wiki/Events)<br>
 
 ### Message Components
-- [Basics](https://github.com/nuttmegg/discord.ps/wiki/Component-Basics)
-- [Embeds](https://github.com/nuttmegg/discord.ps/wiki/Embeds)
-- [Buttons](https://github.com/nuttmegg/discord.ps/wiki/Buttons)
-- [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)
-- [Action Rows](https://github.com/nuttmegg/discord.ps/wiki/Action-Rows)
+> [Basics](https://github.com/nuttmegg/discord.ps/wiki/Component-Basics)<br>
+> [Embeds](https://github.com/nuttmegg/discord.ps/wiki/Embeds)<br>
+> [Buttons](https://github.com/nuttmegg/discord.ps/wiki/Buttons)<br>
+> [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)<br>
+> [Action Rows](https://github.com/nuttmegg/discord.ps/wiki/Action-Rows)<br>
 
 ### Fetches
 - [Fetching Users](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Users)
