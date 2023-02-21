@@ -17,6 +17,7 @@
 - [Fetching Guilds](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Guilds)
 ### Voice
 - [Joining and Leaving](https://github.com/nuttmegg/discord.ps/wiki/Joining-and-Leaving)
+- [Finding Users](https://github.com/nuttmegg/discord.ps/wiki/Finding-Users)
 - [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Voice-Moderation)
 ### Miscellaneous
 - [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)
