@@ -34,7 +34,12 @@
 ### Channel
 - [Permissions](https://github.com/nuttmegg/discord.ps/wiki/Channel-Permissions)
 - [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Channel-Moderation)
-- [Slowmode](https://github.com/nuttmegg/discord.ps/wiki/Slowmode)
+- [Slowmode](https://github.com/nuttmegg/discord.ps/wiki/Channel-Slowmode)
+
+### User
+- [Permissions](https://github.com/nuttmegg/discord.ps/wiki/User-Permissions)
+- [Avatar](https://github.com/nuttmegg/discord.ps/wiki/User-Avatar)
+- [Roles](https://github.com/nuttmegg/discord.ps/wiki/User-Roles)
 
 ### Miscellaneous
 - [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)
