@@ -28,8 +28,8 @@ channel.join();
 Though modified to work for the new version and with the PSClient<br>
 Join is called with PSClient.voice.join(channel) as you can see here in this example where it finds where a user is then joins their voice channel:
 ```js
-PSClient.find(user, (channel) => {
-	PSClient.join(channel);
+PSClient.voice.find(user, (channel) => {
+	PSClient.voice.join(channel);
 	console.log(`Joined ${channel.name}`;
 });
 ```
@@ -38,11 +38,11 @@ PSClient.find(user, (channel) => {
 # Leaving
 Leaving is pretty simple to use only requiring a channel
 ```js
-PSClient.leave(channel);
+PSClient.voice.leave(channel);
 
 // or
 
-PSClient.disconnect(channel);
+PSClient.voice.disconnect(channel);
 ```
 Here's the code for leaving if you want it:
 ```js
