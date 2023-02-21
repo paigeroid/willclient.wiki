@@ -73,7 +73,7 @@ To get a message's context after sending it you can do this:
 ```js
 // YOU HAVE TO USE ASYNC TO USE AWAIT
 
-let message = await ctx.channel.send("a");
+let message = await PSClient.channel.send("a");
 
 console.log(message.content); // "a"
 ```
