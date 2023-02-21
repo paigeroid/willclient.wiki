@@ -4,11 +4,14 @@
 </div>
 
 # Installation
-```
+```console
 npm i nuttmegg/discord.ps
-
-npm i discord.ps (this is not currently available)
 ```
+*⬇⬇ This one is not currently available ⬇⬇*
+```console
+npm i discord.ps
+```
+<br>
 # Setting Up
 ## **Discord.JS Client**
 Discord.PS is built off of Discord.JS so for it to work you need Discord.JS.
