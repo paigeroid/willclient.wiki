@@ -43,4 +43,4 @@
 
 > ### Miscellaneous
 > [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)<br>
-> [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)<br>
+> [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)<br><br>
