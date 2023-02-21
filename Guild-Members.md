@@ -4,7 +4,8 @@
 </div>
 
 # Run Down
-Discord.PS improves on how guild members can be used in a few ways although not as heavily as other guild pages
+Discord.PS improves on how guild members can be used in a few ways although not as heavily as other guild pages<br>
+**THERE ISN'T A NORMAL PSCLIENT.GUILD.MEMBERS OR A PSCLIENT.GUILD.MEMBERF DUE TO UNRELIANCE FROM DISCORD.JS SORRY**
 <br><br>
 
 # Member Count
