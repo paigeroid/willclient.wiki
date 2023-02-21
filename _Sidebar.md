@@ -7,7 +7,7 @@
 - [Events](https://github.com/nuttmegg/discord.ps/wiki/Events)
 
 ### Message Components
-- [Basics](https://github.com/nuttmegg/discord.ps/wiki/Basics)
+- [Basics](https://github.com/nuttmegg/discord.ps/wiki/Component-Basics)
 - [Embeds](https://github.com/nuttmegg/discord.ps/wiki/Embeds)
 - [Buttons](https://github.com/nuttmegg/discord.ps/wiki/Buttons)
 - [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)
