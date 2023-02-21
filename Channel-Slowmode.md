@@ -8,7 +8,7 @@ Discord.PS has built in slowmode support
 <br><br>
 
 # Setting Slowmodes
-The way to set slowmode is PSClient.channel.setSlowmode()<br>
+The way to set a slowmode is PSClient.channel.setSlowmode()<br>
 If no channel is given it defaults to ctx.channel
 ```js
 PSClient.channel.setSlowmode(time, ?channel);
