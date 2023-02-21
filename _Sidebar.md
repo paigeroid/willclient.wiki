@@ -45,4 +45,4 @@
 > [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)<br>
 > [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)<br>
 
-### [Ugly Documentation](https://github.com/nuttmegg/discord.ps/wiki/Ugly-Documentation)<br>
+### [Ugly Documentation](https://github.com/nuttmegg/discord.ps/wiki/Ugly-Documentation)<br><br>
