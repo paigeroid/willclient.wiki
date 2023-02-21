@@ -6,6 +6,10 @@
 > [Commands](https://github.com/nuttmegg/discord.ps/wiki/Commands)<br>
 > [Events](https://github.com/nuttmegg/discord.ps/wiki/Events)<br>
 
+> ### Messages
+> [Basics](https://github.com/nuttmegg/discord.ps/wiki/Message-Basics)<br>
+> [Parts](https://github.com/nuttmegg/discord.ps/wiki/Message-Parts)<br>
+
 > ### Message Components
 > [Basics](https://github.com/nuttmegg/discord.ps/wiki/Component-Basics)<br>
 > [Embeds](https://github.com/nuttmegg/discord.ps/wiki/Embeds)<br>
