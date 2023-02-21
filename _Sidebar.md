@@ -2,9 +2,9 @@
 ### [Home](https://github.com/nuttmegg/discord.ps/wiki)
 
 ### Introductions
-- [Installation & Setup](https://github.com/nuttmegg/discord.ps/wiki/Installation-and-Setup)
-- [Commands](https://github.com/nuttmegg/discord.ps/wiki/Commands)
-- [Events](https://github.com/nuttmegg/discord.ps/wiki/Events)
+> [Installation & Setup](https://github.com/nuttmegg/discord.ps/wiki/Installation-and-Setup)<br>
+> [Commands](https://github.com/nuttmegg/discord.ps/wiki/Commands)<br>
+> [Events](https://github.com/nuttmegg/discord.ps/wiki/Events)<br>
 
 ### Message Components
 - [Basics](https://github.com/nuttmegg/discord.ps/wiki/Component-Basics)
