@@ -17,7 +17,7 @@
 > [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)<br>
 > [Action Rows](https://github.com/nuttmegg/discord.ps/wiki/Action-Rows)<br>
 
-> ### Fetches
+> ### Fetch
 > [Fetching Users](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Users)<br>
 > [Fetching Channels](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Channels)<br>
 > [Fetching Roles](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Roles)<br>
