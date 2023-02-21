@@ -14,33 +14,33 @@
 > [Action Rows](https://github.com/nuttmegg/discord.ps/wiki/Action-Rows)<br>
 
 ### Fetches
-- [Fetching Users](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Users)
-- [Fetching Channels](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Channels)
-- [Fetching Roles](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Roles)
-- [Fetching Guilds](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Guilds)
+> [Fetching Users](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Users)<br>
+> [Fetching Channels](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Channels)<br>
+> [Fetching Roles](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Roles)<br>
+> [Fetching Guilds](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Guilds)<br>
 
 ### Voice
-- [Joining and Leaving](https://github.com/nuttmegg/discord.ps/wiki/Joining-and-Leaving)
-- [Finding Users](https://github.com/nuttmegg/discord.ps/wiki/Finding-Users)
-- [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Voice-Moderation)
+> [Joining and Leaving](https://github.com/nuttmegg/discord.ps/wiki/Joining-and-Leaving)<br>
+> [Finding Users](https://github.com/nuttmegg/discord.ps/wiki/Finding-Users)<br>
+> [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Voice-Moderation)<br>
 
 ### Guild
-- [Members](https://github.com/nuttmegg/discord.ps/wiki/Guild-Members)
-- [Channels](https://github.com/nuttmegg/discord.ps/wiki/Guild-Channels)
-- [Roles](https://github.com/nuttmegg/discord.ps/wiki/Guild-Roles)
-- [Emojis](https://github.com/nuttmegg/discord.ps/wiki/Guild-Emojis)
-- [Stickers](https://github.com/nuttmegg/discord.ps/wiki/Guild-Stickers)
+> [Members](https://github.com/nuttmegg/discord.ps/wiki/Guild-Members)<br>
+> [Channels](https://github.com/nuttmegg/discord.ps/wiki/Guild-Channels)<br>
+> [Roles](https://github.com/nuttmegg/discord.ps/wiki/Guild-Roles)<br>
+> [Emojis](https://github.com/nuttmegg/discord.ps/wiki/Guild-Emojis)<br>
+> [Stickers](https://github.com/nuttmegg/discord.ps/wiki/Guild-Stickers)<br>
 
 ### Channel
-- [Permissions](https://github.com/nuttmegg/discord.ps/wiki/Channel-Permissions)
-- [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Channel-Moderation)
-- [Slowmode](https://github.com/nuttmegg/discord.ps/wiki/Channel-Slowmode)
+> [Permissions](https://github.com/nuttmegg/discord.ps/wiki/Channel-Permissions)<br>
+> [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Channel-Moderation)<br>
+> [Slowmode](https://github.com/nuttmegg/discord.ps/wiki/Channel-Slowmode)<br>
 
 ### User
-- [Permissions](https://github.com/nuttmegg/discord.ps/wiki/User-Permissions)
-- [Avatar](https://github.com/nuttmegg/discord.ps/wiki/User-Avatar)
-- [Roles](https://github.com/nuttmegg/discord.ps/wiki/User-Roles)
+> [Permissions](https://github.com/nuttmegg/discord.ps/wiki/User-Permissions)<br>
+> [Avatar](https://github.com/nuttmegg/discord.ps/wiki/User-Avatar)<br>
+> [Roles](https://github.com/nuttmegg/discord.ps/wiki/User-Roles)<br>
 
 ### Miscellaneous
-- [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)
-- [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)
+> [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)<br>
+> [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)<br>
