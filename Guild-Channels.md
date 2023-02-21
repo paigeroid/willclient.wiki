@@ -8,7 +8,7 @@ Discord.PS improves on how guild channels can be used in a few ways
 <br><br>
 
 # Channel Count
-Discord.PS' channel count uses the bot's channel cache so it may not be accurate until you restart the bot
+Discord.PS' channel count uses the guild's channel cache so it may not be accurate until you restart the bot
 ```js
 PSClient.guild.channelCount(?guild);
 ```
@@ -16,15 +16,15 @@ PSClient.guild.channelCount(?guild);
 
 # Channels
 PSClient.guild.channels() returns a list of all channels only excluding categories (text, voice, and thread)<br>
-Uses the bot's channel cache so it may not update until you restart the bot
+Uses the guild's channel cache so it may not update until you restart the bot
 ```js
 PSClient.guild.channels(?guild);
 ```
 <br>
 
 # Text Channels
-PSClient.guild.textChannels() returns a list of only text channels
-Uses the bot's channel cache so it may not update until you restart the bot
+PSClient.guild.textChannels() returns a list of only text channels<br>
+Uses the guild's channel cache so it may not update until you restart the bot
 ```js
 PSClient.guild.textChannels(?guild);
 
@@ -35,8 +35,8 @@ PSClient.guild.TCs(?guild);
 <br>
 
 # Voice Channels
-PSClient.guild.voiceChannels() returns a list of only voice channels
-Uses the bot's channel cache so it may not update until you restart the bot
+PSClient.guild.voiceChannels() returns a list of only voice channels<br>
+Uses the guild's channel cache so it may not update until you restart the bot
 ```js
 PSClient.guild.voiceChannels(?guild);
 
@@ -47,8 +47,8 @@ PSClient.guild.VCs(?guild);
 <br>
 
 # Threads
-PSClient.guild.threadChannels() returns a list of only thread channels
-Uses the bot's channel cache so it may not update until you restart the bot
+PSClient.guild.threadChannels() returns a list of only thread channels<br>
+Uses the guild's channel cache so it may not update until you restart the bot
 ```js
 PSClient.guild.threadChannels(?guild);
 
@@ -59,16 +59,16 @@ PSClient.guild.threads(?guild);
 <br>
 
 # Categories
-PSClient.guild.categories() returns a list of only text channels
-Uses the bot's channel cache so it may not update until you restart the bot
+PSClient.guild.categories() returns a list of only text channels<br>
+Uses the guild's channel cache so it may not update until you restart the bot
 ```js
 PSClient.guild.categories(?guild);
 ```
 <br>
 
 # Stuff
-PSClient.guild.stuff() returns a list of all channels (category, text, voice, and thread)
-Uses the bot's channel cache so it may not update until you restart the bot
+PSClient.guild.stuff() returns a list of all channels (category, text, voice, and thread)<br>
+Uses the guild's channel cache so it may not update until you restart the bot
 ```js
 PSClient.guild.stuff(?guild);
 ```
