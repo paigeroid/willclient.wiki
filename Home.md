@@ -5,4 +5,4 @@
 
 Welcome to the Discord.PS wiki page where you can see all the documentation for the api! All of this is very early into development so I will update it as I develop it.<br><br>
 
-If you have any issues, bugs, or suggestions report them [here](https://github.com/nuttmegg/discord.ps/issues)
+If you have any issues, bugs or suggestions report them [here](https://github.com/nuttmegg/discord.ps/issues)
