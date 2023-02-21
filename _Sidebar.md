@@ -24,6 +24,13 @@
 - [Finding Users](https://github.com/nuttmegg/discord.ps/wiki/Finding-Users)
 - [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Voice-Moderation)
 
+### Guild
+- [Members](https://github.com/nuttmegg/discord.ps/wiki/Guild-Members)
+- [Channels](https://github.com/nuttmegg/discord.ps/wiki/Guild-Channels)
+- [Roles](https://github.com/nuttmegg/discord.ps/wiki/Guild-Roles)
+- [Emojis](https://github.com/nuttmegg/discord.ps/wiki/Guild-Emojis)
+- [Stickers](https://github.com/nuttmegg/discord.ps/wiki/Guild-Stickers)
+
 ### Miscellaneous
 - [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)
 - [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)
