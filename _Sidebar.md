@@ -15,6 +15,9 @@
 - [Fetching Channels](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Channels)
 - [Fetching Roles](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Roles)
 - [Fetching Guilds](https://github.com/nuttmegg/discord.ps/wiki/Fetching-Guilds)
+### Voice
+- [Joining and Leaving](https://github.com/nuttmegg/discord.ps/wiki/Joining-and-Leaving)
+- [Moderation](https://github.com/nuttmegg/discord.ps/wiki/Voice-Moderation)
 ### Miscellaneous
 - [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)
 - [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)
