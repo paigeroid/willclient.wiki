@@ -1,10 +1,10 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Selections in Discord.PS function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier<br>
+Selections in Discord+PS function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier<br>
 For more info on select menus and how they're formatted check out [this](https://discordjs.guide/interactions/select-menus.html#building-and-sending-select-menus)
 <br><br>
 
