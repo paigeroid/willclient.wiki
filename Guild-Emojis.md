@@ -1,14 +1,14 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Discord.PS improves on how guild emojis can be used in a few ways
+Discord+PS improves on how guild emojis can be used in a few ways
 <br><br>
 
 # Emoji Count
-Discord.PS' emoji count uses the guild's emoji cache so it may not be accurate until you restart the bot
+Discord+PS' emoji count uses the guild's emoji cache so it may not be accurate until you restart the bot
 ```js
 PSClient.guild.emojiCount(?guild);
 ```
