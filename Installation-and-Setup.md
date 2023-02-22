@@ -5,9 +5,6 @@
 
 # Installation
 ```console
-npm i nuttmegg/discord.ps
-```
-```console
 npm i discord.ps
 ```
 
