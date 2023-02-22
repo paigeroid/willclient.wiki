@@ -1,10 +1,10 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Discord.PS has built in slowmode support
+Discord+PS has built in slowmode support
 <br><br>
 
 # Setting Slowmodes
