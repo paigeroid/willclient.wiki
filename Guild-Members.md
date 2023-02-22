@@ -1,15 +1,15 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Discord.PS improves on how guild members can be used in a few ways although not as heavily as other guild pages<br>
+Discord+PS improves on how guild members can be used in a few ways although not as heavily as other guild pages<br>
 **THERE ISN'T A NORMAL PSCLIENT.GUILD.MEMBERS OR A PSCLIENT.GUILD.MEMBERF DUE TO UNRELIANCE FROM DISCORD.JS SORRY**
 <br><br>
 
 # Member Count
-Discord.PS' member count is the same as Discord.JS
+Discord+PS' member count is the same as Discord.JS
 ```js
 PSClient.guild.memberCount(?guild);
 ```
