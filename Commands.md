@@ -1,6 +1,6 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
@@ -77,14 +77,14 @@ PSClient.command( {name: "avatar", aliases: ["av"], cooldown: "1s"}, (ctx, cmd) 
     return ctx.reply(PSClient.user.avatar(user));
 });
 ```
-for more info on things like time you can check out the page on time [here](https://github.com/nuttmegg/discord.ps/wiki/Time)
+for more info on things like time you can check out the page on time [here](https://github.com/nuttmegg/discordpps/wiki/Time)
 <br><br>
 
 # Command Related Functions
 ### PSClient.command
 - **Description:** Used to create commands
 - **Setup:** PSClient.command( {name, ?aliases, ?cooldown}, function )
-- **Parts:** [ctx and cmd](https://github.com/nuttmegg/discord.ps/wiki/Commands#command-returns)
+- **Parts:** [ctx and cmd](https://github.com/nuttmegg/discordpps/wiki/Commands#command-returns)
 <br>
 
 ### PSClient.commandList
