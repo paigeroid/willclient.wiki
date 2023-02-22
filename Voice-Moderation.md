@@ -1,10 +1,10 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Discord.PS has multiple ways of moderating VCs that are not currently supported in Discord.JS as heavily
+Discord+PS has multiple ways of moderating VCs that are not currently supported in Discord.JS as heavily
 <br><br>
 
 # Muting and Unmuting
@@ -56,7 +56,7 @@ PSClient.command({name: "deafen"}, async (ctx, cmd) => {
 <br>
 
 # Locking and Unlocking
-Locking is a new Discord.PS feature that mutes and deafens, you can lock individual users using PSClient.voice.lockUser() or you can lock entire vcs using PSClient.voice.lock()
+Locking is a new Discord+PS feature that mutes and deafens, you can lock individual users using PSClient.voice.lockUser() or you can lock entire vcs using PSClient.voice.lock()
 ```js
 PSClient.voice.lock(channel);
 PSClient.voice.unlock(channel);
@@ -81,7 +81,7 @@ PSClient.command({name: "lock"}, async (ctx, cmd) => {
 # Limitations
 If you are interested the reason why it's more difficult is because of how Discord.JS handles muting and deafening<br>
 In Discord.JS the only way to mute/deafen a user in a voice channel is by finding them in a voice channel and then using user.setMute()<br>
-This is how it's handled in Discord.PS:
+This is how it's handled in Discord+PS:
 ```js
 mute(user) {
 	var [psc, client, ctx] = Holder;
