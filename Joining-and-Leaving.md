@@ -1,15 +1,15 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Joining and leaving voice channels in Discord.PS is extremely simple compared to Discord.JS<br>
-For example, here's how to join a voice channel using Discord.PS:
+Joining and leaving voice channels in Discord+PS is extremely simple compared to Discord.JS<br>
+For example, here's how to join a voice channel using Discord+PS:
 ```js
 PSClient.voice.join(channel);
 ```
-And here's how to join a voice channel in Discord.JS
+And here's how to join a voice channel in the current version of Discord.JS as of writing this:
 ```js
 voice.joinVoiceChannel({
 	channelId: channel.id,
