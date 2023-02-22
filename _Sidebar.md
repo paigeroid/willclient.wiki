@@ -14,8 +14,8 @@
 > [Basics](https://github.com/nuttmegg/discordpps/wiki/Component-Basics)<br>
 > [Embeds](https://github.com/nuttmegg/discordpps/wiki/Embeds)<br>
 > [Buttons](https://github.com/nuttmegg/discordpps/wiki/Buttons)<br>
-> [Select Menus](https://github.com/nuttmegg/discord.ps/wiki/Selections)<br>
-> [Action Rows](https://github.com/nuttmegg/discord.ps/wiki/Action-Rows)<br>
+> [Select Menus](https://github.com/nuttmegg/discordpps/wiki/Selections)<br>
+> [Action Rows](https://github.com/nuttmegg/discordpps/wiki/Action-Rows)<br>
 
 > ### Fetch
 > [Fetching Users](https://github.com/nuttmegg/discordpps/wiki/Fetching-Users)<br>
@@ -42,11 +42,11 @@
 
 > ### User
 > [Permissions](https://github.com/nuttmegg/discordpps/wiki/User-Permissions)<br>
-> [Avatar](https://github.com/nuttmegg/discord.ps/wiki/User-Avatar)<br>
-> [Roles](https://github.com/nuttmegg/discord.ps/wiki/User-Roles)<br>
+> [Avatar](https://github.com/nuttmegg/discordpps/wiki/User-Avatar)<br>
+> [Roles](https://github.com/nuttmegg/discordpps/wiki/User-Roles)<br>
 
 > ### Miscellaneous
-> [Time](https://github.com/nuttmegg/discord.ps/wiki/Time)<br>
-> [Sleep](https://github.com/nuttmegg/discord.ps/wiki/Sleep)<br>
+> [Time](https://github.com/nuttmegg/discordpps/wiki/Time)<br>
+> [Sleep](https://github.com/nuttmegg/discordpps/wiki/Sleep)<br>
 
-### [Ugly Documentation](https://github.com/nuttmegg/discord.ps/wiki/Ugly-Documentation)<br><br>
+### [Ugly Documentation](https://github.com/nuttmegg/discordpps/wiki/Ugly-Documentation)<br><br>
