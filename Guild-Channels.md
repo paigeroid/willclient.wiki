@@ -1,14 +1,14 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Discord.PS improves on how guild channels can be used in a few ways
+Discord+PS improves on how guild channels can be used in a few ways
 <br><br>
 
 # Channel Count
-Discord.PS' channel count uses the guild's channel cache so it may not be accurate until you restart the bot
+Discord+PS' channel count uses the guild's channel cache so it may not be accurate until you restart the bot
 ```js
 PSClient.guild.channelCount(?guild);
 ```
