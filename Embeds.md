@@ -4,7 +4,7 @@
 </div>
 
 # Run Down
-Embeds in Discord.PS function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier<br>
+Embeds in Discord+PS function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier<br>
 For more info on embeds and how they're formatted check out [this](https://discordjs.guide/popular-topics/embeds.html#embed-preview)
 <br><br>
 
@@ -13,12 +13,12 @@ Embeds are classes so they are created like this:
 ```js
 let embed = new PSClient.Embed({/* stuff */});
 ```
-Now we'll go over the new additions of embeds in Discord.PS
+Now we'll go over the new additions of embeds in Discord+PS
 <br><br>
 
 # Embed Colors
-Discord.PS has built in colors that you can use for embeds<br>
-If you want a full list of the colors you can look [here](https://github.com/nuttmegg/discord.ps/blob/main/lists/colorList.txt)<br><br>
+Discord+PS has built in colors that you can use for embeds<br>
+If you want a full list of the colors you can look [here](https://github.com/nuttmegg/discordpps/blob/main/lists/colorList.txt)<br><br>
 
 For this example let's say we want to make the embed color blurple
 ```js
@@ -32,7 +32,7 @@ For this example let's say we want to make the embed color blurple
 <br>
 
 # Embed Timestamps
-Discord.PS also has built in times that you can use for embeds<br>
+Discord+PS also has built in times that you can use for embeds<br>
 You can either just make the timestamp value "now" or "current" or alternatively you can use PSClient.time and they should function the same.
 ```js
 {
