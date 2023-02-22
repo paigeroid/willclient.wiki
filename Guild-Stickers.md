@@ -1,14 +1,14 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Discord.PS improves on how guild stickers can be used in a few ways
+Discord+PS improves on how guild stickers can be used in a few ways
 <br><br>
 
 # Sticker Count
-Discord.PS' sticker count uses the guild's sticker cache so it may not be accurate until you restart the bot
+Discord+PS' sticker count uses the guild's sticker cache so it may not be accurate until you restart the bot
 ```js
 PSClient.guild.stickerCount(?guild);
 ```
