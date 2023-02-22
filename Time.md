@@ -1,10 +1,10 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Discord.PS has built in unix and embed times that you can use in messages to show things like relative times as well as others<br>
+Discord+PS has built in unix and embed times that you can use in messages to show things like relative times as well as others<br>
 For more info on message timestamps you can look [here](https://gist.github.com/LeviSnoot/d9147767abeef2f770e9ddcd91eb85aa)
 <br><br>
 
