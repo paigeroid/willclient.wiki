@@ -1,4 +1,4 @@
-# Discord.PS Docs
+# Discord+PS Docs
 ### [Home](https://github.com/nuttmegg/discord.ps/wiki)
 
 > ### Introduction
