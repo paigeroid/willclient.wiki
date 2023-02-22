@@ -1,10 +1,10 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Discord.PS has a custom permission system that's simpler to use with aliases for certain permissions
+Discord+PS has a custom permission system that's simpler to use with aliases for certain permissions
 <br><br>
 
 # Permission Cache
@@ -42,4 +42,4 @@ PSClient.user.hasPermissions(array, ?user);
 <br>
 
 # Permission List
-If you want to learn more about all the current permissions take a visit to the [permissions list](https://github.com/nuttmegg/discord.ps/blob/main/lists/permissionsList.txt)
+If you want to learn more about all the current permissions take a visit to the [permissions list](https://github.com/nuttmegg/discordpps/blob/main/lists/permissionsList.txt)
