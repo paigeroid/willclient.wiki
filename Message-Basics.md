@@ -1,6 +1,6 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
@@ -8,7 +8,7 @@ There are various ways to format and send messages
 <br><br>
 
 # Sending In Channels
-Discord.PS has a similar format for sending as Discord.JS with a few additions and changes
+Discord+PS has a similar format for sending as Discord.JS with a few additions and changes
 ```js
 PSClient.channel.send(content);
 
@@ -25,7 +25,7 @@ PSClient.reply(content);
 <br>
 
 # Automatically Deleting
-Discord.PS has built in auto deleting that can be used<br>
+Discord+PS has built in auto deleting that can be used<br>
 In this example it deletes after 5 seconds
 ```js
 PSClient.channel.send(content, {deleteAfter: "3s"});
