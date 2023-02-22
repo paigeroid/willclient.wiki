@@ -1,10 +1,10 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
+	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
 # Run Down
-Discord.PS has built in channel moderation functions such as purge, lock, and unlock
+Discord+PS has built in channel moderation functions such as purge, lock, and unlock
 <br><br>
 
 # Purge
