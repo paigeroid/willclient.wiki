@@ -3,9 +3,12 @@
 	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
 </div>
 
-# Installation
+## Installation
 ```console
 npm i discordpps
+```
+```console
+npm i nuttmegg/discordpps
 ```
 
 <br>
