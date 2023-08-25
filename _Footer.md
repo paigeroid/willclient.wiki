@@ -1,11 +1,11 @@
 # Examples
-For a look at some examples check out the [examples folder](https://github.com/nuttmegg/discordpps/tree/main/examples)<br>
+For a look at some examples check out the [examples folder](https://github.com/paigeroid/willclient/tree/main/examples)<br>
 
 # Change Logs
-If anything with the API is changed you can look to the [change logs folder](https://github.com/nuttmegg/discordpps/tree/main/change%20logs) for info on it<br>
+If anything with the mod is updated you can look to the [releases](https://github.com/paigeroid/willclient/releases) for info on it<br>
 
 # Source Code
-For a look into the development check out the [index.js file](https://github.com/nuttmegg/discordpps/blob/main/index.js)<br>
+For a look into the development check out the [index.js file](https://github.com/paigeroid/willclient/blob/main/index.js)<br>
 
 # Disclaimer
 This mod is not associated with the creators of [Discord](https://discord.com), [Discord.JS](https://discord.js.org), or [Discord.PY](https://github.com/Rapptz/discord.py) this was created out of love for Discord bot development because I wanted to make things easier for people. I do not condone harassment of the original developers and or anyone else involved in the creation of them.<br><br>
