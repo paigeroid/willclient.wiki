@@ -1,14 +1,14 @@
 <div align="center">
 	<br />
-	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
+	<img height=200 src="https://github.com/paigeroid/willclient/blob/main/assets/wc-docs.png">
 </div>
 
 ## Installation
 ```console
-npm i discordpps
+npm i willclient
 ```
 ```console
-npm i nuttmegg/discordpps
+npm i paigeroid/willclient
 ```
 
 <br>
