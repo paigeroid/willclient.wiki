@@ -43,8 +43,8 @@ wc.command("ping", (ctx) => {
     ctx.reply("pong!");
 });
 ```
-```js
 !say command
+```js
 wc.command("say", (ctx, cmd) => {
     console.log(cmd.args[0]); // "arguments"
     console.log(cmd.args[1]); // "are"
@@ -53,8 +53,8 @@ wc.command("say", (ctx, cmd) => {
     ctx.channel.send(cmd.args.join(" ")); // sends "arguments are a thing!"
 });
 ```
-```js
 !avatar command
+```js
 wc.command( {name: "avatar", aliases: ["av"]}, (ctx, cmd) => {
     // if there is no argument it defaults to the message author
     let user = wc.fetchUser(cmd.args[0]);
