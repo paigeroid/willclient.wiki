@@ -10,7 +10,7 @@
 - ID `String`: ID of the emoji
 - Animated `Boolean`: If the emoji is animated or not
 - URL `String`: Image URL for the emoji (gif if animated png if not)
-```json
+```js
 {
     name: "EmojiName",
     id: "EmojiID",
