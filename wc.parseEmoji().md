@@ -14,7 +14,7 @@
 {
     name: "EmojiName",
     id: "EmojiID",
-    animated: true/false,
+    animated: true || false,
     url: "https://cdn.discordapp.com/emojis/EmojiID.png"
 
 }
