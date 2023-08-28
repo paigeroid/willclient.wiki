@@ -12,7 +12,7 @@
 
 ## Setup
 ```js
-wc.event("event", (ctx) => {
+wc.event("event", async (ctx) => {
     // action
 })
 ```
@@ -22,18 +22,18 @@ wc.event("event", (ctx) => {
 discord.js comparison
 ```js
 // discord.js
-client.on("ready", (ctx) => {
+client.on("ready", async (ctx) => {
     console.log(`Logged in as @${ctx.user.username} (${ctx.user.id})`);
 });
 
 // willclient
-wc.event("ready", (ctx) => {
+wc.event("ready", async (ctx) => {
     console.log(`Logged in as @${ctx.user.username} (${ctx.user.id})`);
 });
 ```
 welcome message
 ```js
-wc.event("join", (ctx) => {
+wc.event("join", async (ctx) => {
     let channel = await wc.fetchChannel("welcome channel ID")
 
     channel.send(`Welcome ${ctx.user}!`)
@@ -41,7 +41,7 @@ wc.event("join", (ctx) => {
 ```
 button press
 ```js
-wc.event("buttonPress", (ctx) => {
+wc.event("buttonPress", async (ctx) => {
     if (ctx.customId == "accept") {
         ctx.reply("Accepted!")
     }
