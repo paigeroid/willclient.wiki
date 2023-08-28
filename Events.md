@@ -1,16 +1,10 @@
-<div align="center">
-	<br />
-	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
-</div>
-
-# Run Down
-Events in Discord+PS work differently than Discord.JS because they have their own list of custom events such as button and select menu events<br><br>
-For a full list of events go [here](https://github.com/nuttmegg/discordpps/blob/main/lists/eventList.txt)
+Events work differently than Discord.JS because they have their own list of custom events such as button and select menu events<br><br>
+For a full list of events go [here](https://github.com/paigeroid/willclient/blob/main/lists/eventList.js)
 
 <br>
 
 # Event Listening
-Events while working differently are cross compatible with Discord.JS' Client.on() function the only main difference is the fact that Discord+PS has custom events.<br><br>
+Events while working differently are cross compatible with Discord.JS' client.on() function the only main difference is the fact that wc has custom events.<br><br>
 
 In this example it logs the bot's tag (user#6868) when the bot is run
 ```js
@@ -19,14 +13,14 @@ Client.on("ready", (ctx) => {
     console.log(`Logged in as ${ctx.user.tag}`);
 });
 
-// discord+ps
-PSClient.event("ready", (ctx) => {
+// willclient
+wc.event("ready", (ctx) => {
     console.log(`Logged in as ${ctx.user.tag}`);
 });
 ```
 Events can be used to do things like respond to buttons like in this example
 ```js
-PSClient.event("buttonPress", (ctx) => {
+wc.event("buttonPress", (ctx) => {
     if (ctx.customId == "accept") {
         ctx.reply("Accepted!")
     }
@@ -35,34 +29,34 @@ PSClient.event("buttonPress", (ctx) => {
 <br>
 
 # Event Related Functions
-### PSClient.event
+### wc.event()
 - **Description:** creates a new event listener
-- **Setup:** PSClient.event(name, function)
+- **Setup:** wc.event(name, function)
 - **Aliases:** on, action
-- **Parts:** [ctx](https://github.com/nuttmegg/discordpps/wiki/Events#event-listening)
+- **Parts:** [ctx](https://github.com/paigeroid/willclient/wiki/Events#event-listening)
 <br>
 
-### PSClient.eventList
+### wc.eventList
 - **Description:** Object with every event and it's Discord.JS version
-- **Setup:** PSClient.eventList
+- **Setup:** wc.eventList
 - **Returns:** `Object`
 <br>
 
-### PSClient.buttonAction
+### wc.buttonAction()
 - **Description:** event listener specifically for buttons
-- **Setup:** PSClient.buttonAction(function)
-- **Parts:** [ctx](https://github.com/nuttmegg/discordpps/wiki/Events#event-listening)
+- **Setup:** wc.buttonAction(function)
+- **Parts:** [ctx](https://github.com/paigeroid/willclient/wiki/Events#event-listening)
 <br>
 
-### PSClient.selectionAction
+### wc.selectionAction()
 - **Description:** event listener specifically for selections
-- **Setup:** PSClient.selectionAction(function)
+- **Setup:** wc.selectionAction(function)
 - **Aliases:** selectMenuAction
-- **Parts:** [ctx](https://github.com/nuttmegg/discordpps/wiki/Events#event-listening)
+- **Parts:** [ctx](https://github.com/paigeroid/willclient/wiki/Events#event-listening)
 <br>
 
-### PSClient.rowAction
+### wc.rowAction()
 - **Description:** event listener specifically for action rows
-- **Setup:** PSClient.rowAction(function)
-- **Parts:** [ctx](https://github.com/nuttmegg/discordpps/wiki/Events#event-listening)
+- **Setup:** wc.rowAction(function)
+- **Parts:** [ctx](https://github.com/paigeroid/willclient/wiki/Events#event-listening)
 <br>
