@@ -8,11 +8,11 @@
 
 ## Setup
 ```js
-wc.fetchGuildRole("Role ID")
+await wc.fetchGuildRole("Role ID")
 
-wc.fetchGuildRole("Role ID", Guild)
+await wc.fetchGuildRole("Role ID", Guild)
 
-wc.fetchGuildRole("<@&Role ID>")
+await wc.fetchGuildRole("<@&Role ID>")
 
-wc.fetchGuildRole("<@&Role ID>", Guild)
+await wc.fetchGuildRole("<@&Role ID>", Guild)
 ```
