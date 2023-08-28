@@ -6,16 +6,16 @@ For a full list of events go [here](https://github.com/paigeroid/willclient/blob
 # Event Listening
 Events while working differently are cross compatible with Discord.JS' client.on() function the only main difference is the fact that wc has custom events.<br><br>
 
-In this example it logs the bot's tag (user#6868) when the bot is run
+In this example it logs the bot's username and ID
 ```js
 // discord.js
 client.on("ready", (ctx) => {
-    console.log(`Logged in as ${ctx.user.tag}`);
+    console.log(`Logged in as @${ctx.user.username} (${ctx.user.id})`);
 });
 
 // willclient
 wc.event("ready", (ctx) => {
-    console.log(`Logged in as ${ctx.user.tag}`);
+    console.log(`Logged in as @${ctx.user.username} (${ctx.user.id})`);
 });
 ```
 Events can be used to do things like respond to buttons like in this example
@@ -45,7 +45,7 @@ wc.buttonAction( (ctx) => {
 <br>
 
 ### wc.eventList
-- **Description:** Object with every event and it's Discord.JS version
+- **Description:** Object with every custom event and it's Discord.JS version
 - **Setup:** wc.eventList
 - **Returns:** `Object`
 <br>
