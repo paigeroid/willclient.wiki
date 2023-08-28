@@ -25,10 +25,6 @@
 > [Buttons](https://github.com/paigeroid/willclient/wiki/Buttons)<br>
 > [Selections](https://github.com/paigeroid/willclient/wiki/Selections)<br>
 > [Action Rows](https://github.com/paigeroid/willclient/wiki/Action-Rows)<br>
-> [new wc.Embed()](https://github.com/paigeroid/willclient/wiki/new-wc.Embed())<br>
-> [new wc.Button()](https://github.com/paigeroid/willclient/wiki/new-wc.Button())<br>
-> [new wc.Selection()](https://github.com/paigeroid/willclient/wiki/new-wc.Selection())<br>
-> [new wc.ActionRow()](https://github.com/paigeroid/willclient/wiki/new-wc.ActionRow())<br>
 
 > ### Cooldowns
 > [Basics](https://github.com/paigeroid/willclient/wiki/Cooldown-Basics)<br>
