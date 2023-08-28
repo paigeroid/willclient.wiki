@@ -1,9 +1,3 @@
-<div align="center">
-	<br />
-	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
-</div>
-
-# Run Down
 Action rows are what puts buttons and selections together on one row<br>
 you can have up to 5 action rows per message
 <br><br>
@@ -11,7 +5,7 @@ you can have up to 5 action rows per message
 # Creating Action Rows
 Action rows are classes so they are created like this:
 ```js
-let row = new PSClient.ActionRow([/* stuff */]);
+let row = new wc.ActionRow([/* stuff */]);
 ```
 <br>
 
@@ -24,12 +18,3 @@ ActionRow = class {
 	}
 }
 ```
-<br>
-
-# Action Row Related Functions
-### PSClient.ActionRow
-- **Description:** Used to create action rows
-- **Setup:** new PSClient.ActionRow(Array)
-- **Aliases:** Row
-- **Returns:** `Object`
-<br>
