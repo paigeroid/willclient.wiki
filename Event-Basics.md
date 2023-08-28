@@ -25,6 +25,14 @@ wc.event("buttonPress", (ctx) => {
         ctx.reply("Accepted!")
     }
 });
+
+// or
+
+wc.buttonAction( (ctx) => {
+    if (ctx.customId == "accept") {
+        ctx.reply("Accepted!")
+    }
+});
 ```
 <br>
 
