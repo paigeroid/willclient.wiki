@@ -7,7 +7,7 @@
 
 ## Setup
 ```js
-wc.fetchReply()
+await wc.fetchReply()
 
-wc.fetchReply(Message)
+await wc.fetchReply(Message)
 ```
