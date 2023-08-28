@@ -15,4 +15,12 @@ wc.fetchGuildMember("User ID")
 wc.fetchGuildUser("User ID", Guild)
 
 wc.fetchGuildMember("User ID", Guild)
+
+wc.fetchGuildUser("<@User ID>")
+
+wc.fetchGuildMember("<@User ID>")
+
+wc.fetchGuildUser("<@User ID>", Guild)
+
+wc.fetchGuildMember("<@User ID>", Guild)
 ```
