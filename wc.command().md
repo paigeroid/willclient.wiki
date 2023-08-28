@@ -10,6 +10,7 @@
 - Name `String`: The name of the command 
 - Aliases `Array`: Array of alternate names for the command
 - Cooldown `String` or `Number`: Cooldown for the command, if number it defaults to seconds. ( 10 == "10s")
+- Action `Function`: What is done when the command is ran
 <br>
 
 ## Setup
