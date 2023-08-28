@@ -1,4 +1,4 @@
-- Description: Fetches a user by ID
+- Description: Fetches a guild user by ID
 <br>
 
 ## Parameters
