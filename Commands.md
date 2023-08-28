@@ -35,7 +35,7 @@ When a command is run it returns ctx (message context) and cmd (command info)<br
 Arguments are an array of things given after the command<br>
 For this example let's make a !say command, if the message is "!say arguments are a thing!" you can use that in your command like this:
 ```js
-wc.command( {name: "say"}, (ctx, cmd) => {
+wc.command("say", (ctx, cmd) => {
 	console.log(cmd.args[0]); // "arguments"
 	console.log(cmd.args[1]); // "are"
 	console.log(cmd.args[cmd.args.length-1]); // "thing!"
