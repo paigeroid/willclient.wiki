@@ -3,7 +3,7 @@
 
 ## Parameters
 - call `String`: Name used to reference the compiled stuff
-- path `String`: The path for the folder that it runs through
+- path `String`: The path for the folder that it compiles
 - ?ignore `Array`: Files that it ignores (automatically ignores index.js files)
 - ?action `Function`: Action it does for the file (automatically just runs it)
 - ?json `Boolean`: If it should include .json files or not
