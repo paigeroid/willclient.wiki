@@ -7,11 +7,11 @@
 
 ## Setup
 ```js
-wc.fetchRole("Role ID")
+await wc.fetchRole("Role ID")
 
-wc.fetchRole("Role ID")
+await wc.fetchRole("Role ID")
 
-wc.fetchRole("<@&Role ID>")
+await wc.fetchRole("<@&Role ID>")
 
-wc.fetchRole("<@&Role ID>")
+await wc.fetchRole("<@&Role ID>")
 ```
