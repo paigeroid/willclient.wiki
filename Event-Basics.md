@@ -9,18 +9,18 @@ Events while working differently are cross compatible with Discord.JS' client.on
 In this example it logs the bot's username and ID
 ```js
 // discord.js
-client.on("ready", (ctx) => {
+client.on("ready", async (ctx) => {
     console.log(`Logged in as @${ctx.user.username} (${ctx.user.id})`);
 });
 
 // willclient
-wc.event("ready", (ctx) => {
+wc.event("ready", async (ctx) => {
     console.log(`Logged in as @${ctx.user.username} (${ctx.user.id})`);
 });
 ```
 Events can be used to do things like respond to buttons like in this example
 ```js
-wc.event("buttonPress", (ctx) => {
+wc.event("buttonPress", async (ctx) => {
     if (ctx.customId == "accept") {
         ctx.reply("Accepted!")
     }
@@ -28,7 +28,7 @@ wc.event("buttonPress", (ctx) => {
 
 // or
 
-wc.buttonAction( (ctx) => {
+wc.buttonAction( async (ctx) => {
     if (ctx.customId == "accept") {
         ctx.reply("Accepted!")
     }
