@@ -8,7 +8,7 @@
 
 ## Setup
 ```js
-wc.fetchMessage("Message ID")
+await wc.fetchMessage("Message ID")
 
-wc.fetchMessage("Message ID", Channel)
+await wc.fetchMessage("Message ID", Channel)
 ```
