@@ -1,19 +1,13 @@
-<div align="center">
-	<br />
-	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
-</div>
-
-# Run Down
-Commands are prefix commands that are stored in an array inside the PSClient they're a lot simpler to set up compared to Discord.JS and have a variety of features like cooldowns arguments etc
+Commands are stored inside the WC instance and they're a lot simpler to set up compared to Discord.JS and have a variety of features like cooldowns, arguments, aliases, etc
 <br><br>
 
-# Creating Commands
-Commands have a pretty basic setup only requiring a name to be created although they have optional aliases and cooldowns.
+# Creating Prefix Commands
+Prefix commands have a pretty basic setup only requiring a name to be created although they have optional aliases and cooldowns.
 
-In this example let's make a command called "ping" then tell it what to do when it's run<br>
+In this example let's make a prefix command called "ping" then tell it what to do when it's run<br>
 Let's say that you made your prefix "!" if someone were to say "!ping" in chat the bot would reply with "pong!"
 ```js
-PSClient.command( {name: "ping"}, (ctx) => {
+wc.command("ping", (ctx) => {
 	ctx.reply("pong!");
 });
 ```
@@ -28,20 +22,20 @@ Client.on("messageCreate", (ctx) => {
 	}
 });
 ```
-(If you ever need it the way to access commands is through PSClient.commandList)
+(If you ever need it the way to access commands is through wc.commandList)
 <br><br>
 
 # Command Returns
-When a command is run it returns ctx or context and cmd or command<br>
-- ctx is the command's context including things like the author, guild, channel, etc
-- cmd is the PSClient's command info such as name, aliases, arguments, cooldown, etc
+When a command is run it returns ctx (message context) and cmd (command info)<br>
+- ctx is the context of the command's message including things like the author, guild, channel, etc
+- cmd is the command's info such as name, aliases, arguments, cooldown, etc
 <br>
 
 # Using Arguments
 Arguments are an array of things given after the command<br>
 For this example let's make a !say command, if the message is "!say arguments are a thing!" you can use that in your command like this:
 ```js
-PSClient.command( {name: "say"}, (ctx, cmd) => {
+wc.command( {name: "say"}, (ctx, cmd) => {
 	console.log(cmd.args[0]); // "arguments"
 	console.log(cmd.args[1]); // "are"
 	console.log(cmd.args[cmd.args.length-1]); // "thing!"
@@ -53,13 +47,13 @@ PSClient.command( {name: "say"}, (ctx, cmd) => {
 
 # Adding Aliases
 Aliases are alternate names for the commands<br>
-For this example I'll use an avatar command with the aliases as ["av"] when someone says "!av" in chat it should run the command
+For this example let's make an avatar command with the aliases as ["av"] when someone says "!av" in chat it should run the command
 ```js
-PSClient.command( {name: "avatar", aliases: ["av"]}, (ctx, cmd) => {
+wc.command( {name: "avatar", aliases: ["av"]}, (ctx, cmd) => {
     // if there is no argument it defaults to the message author
-    let user = PSClient.fetchUser(cmd.args[0]);
+    let user = wc.fetchUser(cmd.args[0]);
 
-    return ctx.reply(PSClient.user.avatar(user));
+    return ctx.reply(wc.user.avatar(user));
 });
 ```
 <br>
@@ -68,59 +62,59 @@ PSClient.command( {name: "avatar", aliases: ["av"]}, (ctx, cmd) => {
 Cooldowns are the time that it takes for a user to use a command again mostly used for reducing spamming<br>
 Let's take the last command and add a 1 second cooldown
 ```js
-PSClient.command( {name: "avatar", aliases: ["av"], cooldown: "1s"}, (ctx, cmd) => {
-    if (cmd.onCooldown) return PSClient.reply("Command is on cooldown!", {deleteAfter: "1s"});
+wc.command( {name: "avatar", aliases: ["av"], cooldown: "1s"}, (ctx, cmd) => {
+    if (cmd.onCooldown) return wc.reply("Command is on cooldown!", {deleteAfter: "1s"});
     
     // if there is no argument it defaults to the message author
-    let user = PSClient.fetchUser(cmd.args[0]);
+    let user = wc.fetchUser(cmd.args[0]);
 
-    return ctx.reply(PSClient.user.avatar(user));
+    return ctx.reply(wc.user.avatar(user));
 });
 ```
-for more info on things like time you can check out the page on time [here](https://github.com/nuttmegg/discordpps/wiki/Time)
+for more info on things like time you can check out the page on time [here](https://github.com/paigeroid/willclient/wiki/Time)
 <br><br>
 
 # Command Related Functions
-### PSClient.command
+### wc.command()
 - **Description:** Used to create commands
-- **Setup:** PSClient.command( {name, ?aliases, ?cooldown}, function )
-- **Parts:** [ctx and cmd](https://github.com/nuttmegg/discordpps/wiki/Commands#command-returns)
+- **Setup:** wc.command( {name, ?aliases, ?cooldown}, function )
+- **Parts:** [ctx and cmd](https://github.com/paigeroid/willclient/wiki/Commands#command-returns)
 <br>
 
-### PSClient.commandList
+### wc.commandList
 - **Description:** Array of created commands
-- **Setup:** PSClient.commandList
-- **Returns:** `Array`
+- **Setup:** wc.commandList
+- **Returns:** `Stew`
 <br>
 
-### PSClient.commandExists
+### wc.commandExists()
 - **Description:** Checks if a command exists
-- **Setup:** PSClient.commandExists(name)
+- **Setup:** wc.commandExists(name)
 - **Returns:** `Boolean`
 <br>
 
-### PSClient.fetchCommand
+### wc.fetchCommand()
 - **Description:** Fetches the info for a command
-- **Setup:** PSClient.fetchCommand(name, ?func)
+- **Setup:** wc.fetchCommand(name, ?func)
 - **Aliases:** fetchCMD
 - **Returns:** `Object/Function`
 <br>
 
-### PSClient.executeCommand
+### wc.executeCommand
 - **Description:** Used to execute commands manually
-- **Setup:** PSClient.executeCommand(name, ctx, cmd)
+- **Setup:** wc.executeCommand(name, ctx, cmd)
 - **Aliases:** executeCMD
 - **Returns:** `Function`
 <br>
 
-### PSClient.commandFormat
+### wc.commandFormat
 - **Description:** Formats command messages (!command args) for use
-- **Setup:** PSClient.commandFormat(string)
+- **Setup:** wc.commandFormat(string)
 - **Returns:** `Object`
 <br>
 
-### PSClient.commandHandler
-- **Description:** Handles PSClient commands
-- **Setup:** PSClient.commandHandler(ctx)
+### wc.commandHandler
+- **Description:** Handles willclient commands
+- **Setup:** wc.commandHandler(ctx)
 - **Returns:** `None`
 <br>
