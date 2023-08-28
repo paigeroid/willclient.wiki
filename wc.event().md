@@ -1,0 +1,44 @@
+- Description: Creates a new event listener.
+<br>
+
+## Parts
+- ctx `Event`: Context of the event
+<br>
+
+## Setup
+```js
+wc.event("event", (ctx) => {
+    // action
+})
+```
+<br>
+
+## Examples
+discord.js comparison
+```js
+// discord.js
+client.on("ready", (ctx) => {
+    console.log(`Logged in as @${ctx.user.username} (${ctx.user.id})`);
+});
+
+// willclient
+wc.event("ready", (ctx) => {
+    console.log(`Logged in as @${ctx.user.username} (${ctx.user.id})`);
+});
+```
+welcome message
+```js
+wc.event("join", (ctx) => {
+    let channel = await wc.fetchChannel("welcome channel ID")
+
+    channel.send(`Welcome ${ctx.user}!`)
+})
+```
+button press
+```js
+wc.event("buttonPress", (ctx) => {
+    if (ctx.customId == "accept") {
+        ctx.reply("Accepted!")
+    }
+});
+```
