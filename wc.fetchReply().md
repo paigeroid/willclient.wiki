@@ -2,10 +2,12 @@
 <br>
 
 ## Parameters
-- Message `Message`: Message to get the reply from
+- ?Message `Message`: Message to get the reply from (defaults to the message it was used in)
 <br>
 
 ## Setup
 ```js
+wc.fetchReply()
+
 wc.fetchReply(Message)
 ```
