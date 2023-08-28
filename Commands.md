@@ -100,20 +100,20 @@ for more info on things like time you can check out the page on time [here](http
 - **Returns:** `Object/Function`
 <br>
 
-### wc.executeCommand
+### wc.executeCommand()
 - **Description:** Used to execute commands manually
 - **Setup:** wc.executeCommand(name, ctx, cmd)
 - **Aliases:** executeCMD
 - **Returns:** `Function`
 <br>
 
-### wc.commandFormat
+### wc.commandFormat()
 - **Description:** Formats command messages (!command args) for use
 - **Setup:** wc.commandFormat(string)
 - **Returns:** `Object`
 <br>
 
-### wc.commandHandler
+### wc.commandHandler()
 - **Description:** Handles willclient commands
 - **Setup:** wc.commandHandler(ctx)
 - **Returns:** `None`
