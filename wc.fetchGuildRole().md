@@ -1,4 +1,4 @@
-- Description: Fetches a guild role by ID
+- Description: Fetches a guild role by ID or mention
 <br>
 
 ## Parameters
@@ -8,11 +8,11 @@
 
 ## Setup
 ```js
-wc.fetchGuildChannel("Role ID")
+wc.fetchGuildRole("Role ID")
 
-wc.fetchGuildChannel("<@&Role ID>")
+wc.fetchGuildRole("Role ID", Guild)
 
-wc.fetchGuildChannel("Role ID", Guild)
+wc.fetchGuildRole("<@&Role ID>")
 
-wc.fetchGuildChannel("<@&Role ID>", Guild)
+wc.fetchGuildRole("<@&Role ID>", Guild)
 ```
