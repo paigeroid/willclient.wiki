@@ -8,11 +8,11 @@
 
 ## Setup
 ```js
-wc.fetchGuildChannel("Channel ID")
+await wc.fetchGuildChannel("Channel ID")
 
-wc.fetchGuildChannel("Channel ID", Guild)
+await wc.fetchGuildChannel("Channel ID", Guild)
 
-wc.fetchGuildChannel("<#Channel ID>")
+await wc.fetchGuildChannel("<#Channel ID>")
 
-wc.fetchGuildChannel("<#Channel ID>", Guild)
+await wc.fetchGuildChannel("<#Channel ID>", Guild)
 ```
