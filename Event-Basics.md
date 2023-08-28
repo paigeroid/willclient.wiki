@@ -9,7 +9,7 @@ Events while working differently are cross compatible with Discord.JS' client.on
 In this example it logs the bot's tag (user#6868) when the bot is run
 ```js
 // discord.js
-Client.on("ready", (ctx) => {
+client.on("ready", (ctx) => {
     console.log(`Logged in as ${ctx.user.tag}`);
 });
 
