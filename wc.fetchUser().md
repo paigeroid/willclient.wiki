@@ -10,4 +10,8 @@
 wc.fetchUser("User ID")
 
 wc.fetchMember("User ID")
+
+wc.fetchUser("<@User ID>")
+
+wc.fetchMember("<@User ID>")
 ```
