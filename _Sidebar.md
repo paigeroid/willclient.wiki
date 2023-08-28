@@ -25,6 +25,7 @@
 > [Buttons](https://github.com/paigeroid/willclient/wiki/Buttons)<br>
 > [Selections](https://github.com/paigeroid/willclient/wiki/Selections)<br>
 > [Action Rows](https://github.com/paigeroid/willclient/wiki/Action-Rows)<br>
+<br>
 
 > ### Cooldowns
 > [Basics](https://github.com/paigeroid/willclient/wiki/Cooldown-Basics)<br>
