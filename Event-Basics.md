@@ -1,5 +1,5 @@
 Events work differently than Discord.JS because they have their own list of custom events such as button and select menu events<br><br>
-For a full list of events go [here](https://github.com/paigeroid/willclient/blob/main/lists/eventList.js)
+For a full list of events go [here](https://github.com/paigeroid/willclient/blob/main/lists/eventList.js) or use wc.eventList
 
 <br>
 
