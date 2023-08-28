@@ -1,8 +1,8 @@
-- Description: Fetches a guild user by ID
+- Description: Fetches a guild user by ID or mention
 <br>
 
 ## Parameters
-- ID `String`: User ID to fetch
+- ID/Mention `String`: User ID or mention to fetch
 - ?Guild `Guild`: Guild to fetch the user from (defaults to the guild it was used in)
 <br>
 
