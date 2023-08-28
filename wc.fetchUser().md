@@ -8,4 +8,6 @@
 ## Setup
 ```js
 wc.fetchUser("User ID")
+
+wc.fetchMember("User ID")
 ```
