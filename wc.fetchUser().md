@@ -1,8 +1,8 @@
-- Description: Fetches a user by ID
+- Description: Fetches a user by ID or mention
 <br>
 
 ## Parameters
-- ID `String`: User ID to fetch
+- ID/Mention `String`: User ID or mention to fetch
 <br>
 
 ## Setup
