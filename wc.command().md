@@ -37,12 +37,14 @@ wc.command( {name: "name", cooldown: "10s"}, (ctx, cmd) => {
 <br>
 
 ## Examples
+!ping command
 ```js
 wc.command("ping", (ctx) => {
     ctx.reply("pong!");
 });
 ```
 ```js
+!say command
 wc.command("say", (ctx, cmd) => {
     console.log(cmd.args[0]); // "arguments"
     console.log(cmd.args[1]); // "are"
@@ -52,7 +54,19 @@ wc.command("say", (ctx, cmd) => {
 });
 ```
 ```js
+!avatar command
 wc.command( {name: "avatar", aliases: ["av"]}, (ctx, cmd) => {
+    // if there is no argument it defaults to the message author
+    let user = wc.fetchUser(cmd.args[0]);
+
+    return ctx.reply(wc.user.avatar(user));
+});
+```
+!avatar command (with cooldown)
+```js
+wc.command( {name: "avatar", aliases: ["av"], cooldown: "1s"}, (ctx, cmd) => {
+    if (cmd.onCooldown) return wc.reply("Command is on cooldown!", {deleteAfter: "1s"});
+    
     // if there is no argument it defaults to the message author
     let user = wc.fetchUser(cmd.args[0]);
 
