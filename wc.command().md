@@ -34,3 +34,28 @@ wc.command( {name: "name", cooldown: "10s"}, (ctx, cmd) => {
     // action
 })
 ```
+<br>
+
+## Examples
+```js
+wc.command("ping", (ctx) => {
+    ctx.reply("pong!");
+});
+```
+```js
+wc.command("say", (ctx, cmd) => {
+    console.log(cmd.args[0]); // "arguments"
+    console.log(cmd.args[1]); // "are"
+    console.log(cmd.args[cmd.args.length-1]); // "thing!"
+
+    ctx.channel.send(cmd.args.join(" ")); // sends "arguments are a thing!"
+});
+```
+```js
+wc.command( {name: "avatar", aliases: ["av"]}, (ctx, cmd) => {
+    // if there is no argument it defaults to the message author
+    let user = wc.fetchUser(cmd.args[0]);
+
+    return ctx.reply(wc.user.avatar(user));
+});
+```
