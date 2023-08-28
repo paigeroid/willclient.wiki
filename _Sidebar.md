@@ -3,7 +3,7 @@
 
 > ### Introduction
 > [Installation & Setup](https://github.com/paigeroid/willclient/wiki/Installation-and-Setup)<br>
-> [Starter Kit](https://github.com/paigeroid/willclient/wiki/Starter-Kit)<br>
+> [Starter Kit](https://github.com/paigeroid/paiges-wc-kit)<br>
 <br>
 
 > ### Commands
