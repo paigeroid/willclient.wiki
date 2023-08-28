@@ -15,23 +15,23 @@
 
 ## Setup
 ```js
-wc.command("name", (ctx, cmd) => {
+wc.command("name", async (ctx, cmd) => {
     // action
 })
 
-wc.command( {name: "name"}, (ctx, cmd) => {
+wc.command( {name: "name"}, async (ctx, cmd) => {
     // action
 })
 
-wc.command( {name: "name", aliases: ["name2", "name3"]}, (ctx, cmd) => {
+wc.command( {name: "name", aliases: ["name2", "name3"]}, async (ctx, cmd) => {
     // action
 })
 
-wc.command( {name: "name", cooldown: 10}, (ctx, cmd) => {
+wc.command( {name: "name", cooldown: 10}, async (ctx, cmd) => {
     // action
 })
 
-wc.command( {name: "name", cooldown: "10s"}, (ctx, cmd) => {
+wc.command( {name: "name", cooldown: "10s"}, async (ctx, cmd) => {
     // action
 })
 ```
@@ -40,13 +40,13 @@ wc.command( {name: "name", cooldown: "10s"}, (ctx, cmd) => {
 ## Examples
 !ping command
 ```js
-wc.command("ping", (ctx) => {
+wc.command("ping", async (ctx) => {
     ctx.reply("pong!");
 });
 ```
 !say command
 ```js
-wc.command("say", (ctx, cmd) => {
+wc.command("say", async (ctx, cmd) => {
     console.log(cmd.args[0]); // "arguments"
     console.log(cmd.args[1]); // "are"
     console.log(cmd.args[cmd.args.length-1]); // "thing!"
@@ -56,20 +56,20 @@ wc.command("say", (ctx, cmd) => {
 ```
 !avatar command
 ```js
-wc.command( {name: "avatar", aliases: ["av"]}, (ctx, cmd) => {
+wc.command( {name: "avatar", aliases: ["av"]}, async (ctx, cmd) => {
     // if there is no argument it defaults to the message author
-    let user = wc.fetchUser(cmd.args[0]);
+    let user = await wc.fetchUser(cmd.args[0]);
 
     return ctx.reply(wc.user.avatar(user));
 });
 ```
 !avatar command (with cooldown)
 ```js
-wc.command( {name: "avatar", aliases: ["av"], cooldown: "1s"}, (ctx, cmd) => {
+wc.command( {name: "avatar", aliases: ["av"], cooldown: "1s"}, async (ctx, cmd) => {
     if (cmd.onCooldown) return wc.reply("Command is on cooldown!", {deleteAfter: "1s"});
     
     // if there is no argument it defaults to the message author
-    let user = wc.fetchUser(cmd.args[0]);
+    let user = await wc.fetchUser(cmd.args[0]);
 
     return ctx.reply(wc.user.avatar(user));
 });
