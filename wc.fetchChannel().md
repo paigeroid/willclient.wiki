@@ -1,11 +1,13 @@
-- Description: Fetches a channel by ID
+- Description: Fetches a channel by ID or mention
 <br>
 
 ## Parameters
-- ID `String`: Channel ID to fetch
+- ID/Mention `String`: Channel ID or mention to fetch
 <br>
 
 ## Setup
 ```js
 wc.fetchChannel("Channel ID")
+
+wc.fetchChannel("<#Channel ID>")
 ```
