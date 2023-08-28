@@ -1,4 +1,4 @@
-# WC Docs
+# WillClient Docs
 ### [Home](https://github.com/paigeroid/willclient/wiki)
 
 > ### Introduction
