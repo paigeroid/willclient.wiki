@@ -11,11 +11,11 @@
 
 ## Setup
 ```js
-wc.compile("folder", "src/folder")
+wc.compile("folder", "src/classes/folder")
 
-wc.compile("folder", "src/folder", ["index.js"] )
+wc.compile("folder", "src/classes/folder", ["index.js"] )
 
-wc.compile("folder", "src/folder", ["index.js"], (path, file) => { require(`../../${path}/${file}`); })
+wc.compile("folder", "src/classes/folder", ["index.js"], (path, file) => { require(`../../${path}/${file}`); })
 
-wc.compile("folder", "src/folder", ["index.js"], (path, file) => { require(`../../${path}/${file}`); }, true)
+wc.compile("folder", "src/classes/folder", ["index.js"], (path, file) => { require(`../../${path}/${file}`); }, true)
 ```
