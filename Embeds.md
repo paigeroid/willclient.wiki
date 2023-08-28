@@ -1,30 +1,24 @@
-<div align="center">
-	<br />
-	<img src="https://github.com/nuttmegg/discord.ps/blob/main/assets/documentation_logo.png">
-</div>
-
-# Run Down
-Embeds in Discord+PS function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier<br>
+Embeds function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier<br>
 For more info on embeds and how they're formatted check out [this](https://discordjs.guide/popular-topics/embeds.html#embed-preview)
 <br><br>
 
 # Creating Embeds
 Embeds are classes so they are created like this:
 ```js
-let embed = new PSClient.Embed({/* stuff */});
+let embed = new wc.Embed({/* stuff */});
 ```
-Now we'll go over the new additions of embeds in Discord+PS
+Now we'll go over the new additions for embeds
 <br><br>
 
 # Embed Colors
-Discord+PS has built in colors that you can use for embeds<br>
-If you want a full list of the colors you can look [here](https://github.com/nuttmegg/discordpps/blob/main/lists/colorList.txt)<br><br>
+wc has built in colors that you can use for embeds<br>
+If you want a full list of the colors you can look [here](https://github.com/paigeroid/willclient/blob/main/lists/colorList.txt)<br><br>
 
 For this example let's say we want to make the embed color blurple
 ```js
 {
 	// it can be any of these
-	color: psc.colors.blurple
+	color: wc.colors.blurple
 	color: "#7289da"
 	color: 0x7289da
 }
@@ -32,15 +26,15 @@ For this example let's say we want to make the embed color blurple
 <br>
 
 # Embed Timestamps
-Discord+PS also has built in times that you can use for embeds<br>
-You can either just make the timestamp value "now" or "current" or alternatively you can use PSClient.time and they should function the same.
+wc also has built in times that you can use for embeds<br>
+You can either just make the timestamp value "now" or "current" or alternatively you can use wc.time and they should function the same.
 ```js
 {
 	// it can be any of these
 	timestamp: "now"
 	timestamp: "current"
-	timestamp: PSClient.time.now.embed
-	timestamp: PSClient.time.set.embed(date)
+	timestamp: wc.time.now.embed
+	timestamp: wc.time.set.embed(date)
 }
 ```
 <br>
@@ -91,17 +85,3 @@ Embed = class {
 	}
 }
 ```
-<br>
-
-# Embed Related Functions
-### PSClient.Embed
-- **Description:** Used to create embeds
-- **Setup:** new PSClient.Embed(Object)
-- **Returns:** `Object`
-<br>
-
-### PSClient.colors
-- **Description:** Object of colors and their hex values
-- **Setup:** PSClient.colors
-- **Returns:** `Object`
-<br>
