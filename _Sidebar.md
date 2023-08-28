@@ -7,6 +7,7 @@
 <br>
 
 > ### Commands
+> [Syntax](https://github.com/paigeroid/willcleint/wiki/Command-Syntax)<br>
 > [wc.command()](https://github.com/paigeroid/willclient/wiki/wc.command())<br>
 > [wc.slashCommand()](https://github.com/paigeroid/willclient/wiki/wc.slashCommand())<br>
 <br>
