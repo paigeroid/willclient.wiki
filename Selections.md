@@ -1,21 +1,15 @@
-<div align="center">
-	<br />
-	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
-</div>
-
-# Run Down
-Selections in Discord+PS function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier<br>
+Selections function similarly to how they do in Discord.JS except with a few adjustments to make things generally easier<br>
 For more info on select menus and how they're formatted check out [this](https://discordjs.guide/interactions/select-menus.html#building-and-sending-select-menus)
 <br><br>
 
 # Creating Selections
 Selections are classes so they are created like this:
 ```js
-let selection = new PSClient.Selection({/* stuff */});
+let selection = new wc.Selection({/* stuff */});
 
 // or
 
-let selection = new PSClient.SelectMenu({/* stuff */});
+let selection = new wc.SelectMenu({/* stuff */});
 ```
 <br><br>
 
@@ -42,12 +36,3 @@ Selection = class {
 	}
 }
 ```
-<br>
-
-# Selection Related Functions
-### PSClient.Selection
-- **Description:** Used to create selections
-- **Setup:** new PSClient.Selection(Object)
-- **Aliases:** SelectMenu
-- **Returns:** `Object`
-<br>
