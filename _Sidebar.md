@@ -10,11 +10,14 @@
 > [Basics](https://github.com/paigeroid/willclient/wiki/Command-Basics)<br>
 > [wc.command()](https://github.com/paigeroid/willclient/wiki/wc.command())<br>
 > [wc.slash()](https://github.com/paigeroid/willclient/wiki/wc.slash())<br>
+> [wc.commandList](https://github.com/paigeroid/willclient/wiki/wc.commandList)<br>
+> [wc.slashCommandList](https://github.com/paigeroid/willclient/wiki/wc.slashCommandList)<br>
 <br>
 
 > ### Events
 > [Basics](https://github.com/paigeroid/willclient/wiki/Event-Basics)<br>
 > [wc.event()](https://github.com/paigeroid/willclient/wiki/wc.event())<br>
+> [wc.eventList](https://github.com/paigeroid/willclient/wiki/wc.eventList)<br>
 > [wc.buttonAction()](https://github.com/paigeroid/willclient/wiki/wc.buttonAction())<br>
 > [wc.selectionAction()](https://github.com/paigeroid/willclient/wiki/wc.selectionAction())<br>
 > [wc.rowAction()](https://github.com/paigeroid/willclient/wiki/wc.rowAction())<br>
