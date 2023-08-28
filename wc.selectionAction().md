@@ -11,7 +11,7 @@
 
 ## Setup
 ```js
-wc.selectionAction((ctx) => {
+wc.selectionAction( async (ctx) => {
     // action
 })
 ```
@@ -20,7 +20,7 @@ wc.selectionAction((ctx) => {
 ## Example
 quiz
 ```js
-wc.selectionAction(async (ctx) => {
+wc.selectionAction( async (ctx) => {
     if (ctx.customId == "question") {
         if (ctx.values[0] == "a") {
             ctx.reply("You picked Option A!");
