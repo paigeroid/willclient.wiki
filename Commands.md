@@ -14,7 +14,7 @@ wc.command("ping", (ctx) => {
 Now let's compare that to Discord.JS prefix commands:
 ```js
 // discord.js
-Client.on("messageCreate", (ctx) => {
+client.on("messageCreate", (ctx) => {
 	if (!ctx.content.startsWith(prefix) || ctx.content.endsWith(prefix) && ctx.content.startsWith(prefix)) return;
 
 	if (ctx.content.split(" ")[0].toLowerCase() == `${prefix}ping`) {
