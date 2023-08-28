@@ -30,6 +30,19 @@
 > [Action Rows](https://github.com/paigeroid/willclient/wiki/Action-Rows)<br>
 <br>
 
+> ### Fetches and Parses
+> [wc.fetchMessage()](https://github.com/paigeroid/willclient/wiki/wc.fetchMessage())<br>
+> [wc.fetchReply()](https://github.com/paigeroid/willclient/wiki/wc.fetchReply())<br>
+> [wc.fetchUser()](https://github.com/paigeroid/willclient/wiki/wc.fetchUser())<br>
+> [wc.fetchGuildUser()](https://github.com/paigeroid/willclient/wiki/wc.fetchGuildUser())<br>
+> [wc.fetchChannel()](https://github.com/paigeroid/willclient/wiki/wc.fetchChannel())<br>
+> [wc.fetchGuildChannel()](https://github.com/paigeroid/willclient/wiki/wc.fetchGuildChannel())<br>
+> [wc.fetchRole()](https://github.com/paigeroid/willclient/wiki/wc.fetchRole())<br>
+> [wc.fetchGuildRole()](https://github.com/paigeroid/willclient/wiki/wc.fetchGuildRole())<br>
+> [wc.fetchGuild()](https://github.com/paigeroid/willclient/wiki/wc.fetchGuild())<br>
+> [wc.parseEmoji()](https://github.com/paigeroid/willclient/wiki/wc.parseEmoji())<br>
+> [wc.parseSticker()](https://github.com/paigeroid/willclient/wiki/wc.parseSticker())<br>
+
 > ### Cooldowns
 > [Basics](https://github.com/paigeroid/willclient/wiki/Cooldown-Basics)<br>
 > [wc.setCooldown()](https://github.com/paigeroid/willclient/wiki/wc.setCooldown())<br>
