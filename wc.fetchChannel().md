@@ -7,7 +7,7 @@
 
 ## Setup
 ```js
-wc.fetchChannel("Channel ID")
+await wc.fetchChannel("Channel ID")
 
-wc.fetchChannel("<#Channel ID>")
+await wc.fetchChannel("<#Channel ID>")
 ```
