@@ -1,8 +1,8 @@
-- Description: Fetches a guild's channel by ID
+- Description: Fetches a guild's channel by ID or mention
 <br>
 
 ## Parameters
-- ID `String`: Channel ID to fetch
+- ID/Mention `String`: Channel ID or mention to fetch
 - ?Guild `Guild`: Guild to fetch the user from (defaults to the guild it was used in)
 <br>
 
@@ -11,4 +11,8 @@
 wc.fetchGuildChannel("Channel ID")
 
 wc.fetchGuildChannel("Channel ID", Guild)
+
+wc.fetchGuildChannel("<#Channel ID>")
+
+wc.fetchGuildChannel("<#Channel ID>", Guild)
 ```
