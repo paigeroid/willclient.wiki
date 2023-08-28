@@ -7,7 +7,7 @@
 <br>
 
 > ### Commands
-> [Basics](https://github.com/paigeroid/willcleint/wiki/Command-Basics)<br>
+> [Basics](https://github.com/paigeroid/willclient/wiki/Command-Basics)<br>
 > [wc.command()](https://github.com/paigeroid/willclient/wiki/wc.command())<br>
 > [wc.slashCommand()](https://github.com/paigeroid/willclient/wiki/wc.slashCommand())<br>
 <br>
