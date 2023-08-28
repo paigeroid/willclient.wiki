@@ -9,9 +9,9 @@
 
 ## Setup
 ```js
-wc.build("src/folder")
+wc.build("src/commands/folder")
 
-wc.build("src/folder", ["index.js"] )
+wc.build("src/commands/folder", ["index.js"] )
 
-wc.build("src/folder", ["index.js"], (path, file) => { require(`../../${path}/${file}`); })
+wc.build("src/commands/folder", ["index.js"], (path, file) => { require(`../../${path}/${file}`); })
 ```
