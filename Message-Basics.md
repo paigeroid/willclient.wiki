@@ -47,7 +47,7 @@ wc.send({embeds: [embed1, embed2]});
 
 # Components
 Components like buttons and selections are put into messages using this:
-```jsf
+```js
 // any of these work
 let row = new wc.ActionRow([button]);
 let row = new wc.ActionRow([selection]);
