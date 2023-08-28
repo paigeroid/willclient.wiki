@@ -5,6 +5,11 @@
 - ctx `Event`: Context of the event
 <br>
 
+## Parameters
+- Event `String`: The name of the event (for a full list go [here](https://github.com/paigeroid/willclient/blob/main/lists/eventList.js))
+- Action `Function`: What it does when the event occurs 
+<br>
+
 ## Setup
 ```js
 wc.event("event", (ctx) => {
