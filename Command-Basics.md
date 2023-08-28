@@ -66,7 +66,7 @@ wc.command( {name: "avatar", aliases: ["av"], cooldown: "1s"}, async (ctx, cmd) 
     if (cmd.onCooldown) return wc.reply("Command is on cooldown!", {deleteAfter: "1s"});
     
     // if there is no argument it defaults to the message author
-    let user = async wc.fetchUser(cmd.args[0]);
+    let user = await wc.fetchUser(cmd.args[0]);
 
     return ctx.reply(wc.user.avatar(user));
 });
