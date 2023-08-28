@@ -1,9 +1,3 @@
-<div align="center">
-	<br />
-	<img src="https://github.com/nuttmegg/discordpps/blob/main/assets/documentation_logo.png">
-</div>
-
-# Run Down
 Messages have many parts that can be used
 <br><br>
 
