@@ -11,7 +11,7 @@
 
 ## Setup
 ```js
-wc.buttonAction((ctx) => {
+wc.buttonAction( async (ctx) => {
     // action
 })
 ```
@@ -19,7 +19,7 @@ wc.buttonAction((ctx) => {
 
 ## Example
 ```js
-wc.buttonAction((ctx) => {
+wc.buttonAction( async (ctx) => {
     if (ctx.customId == "accept") {
         ctx.reply("Accepted!")
     }
