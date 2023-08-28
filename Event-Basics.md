@@ -34,37 +34,3 @@ wc.buttonAction( (ctx) => {
     }
 });
 ```
-<br>
-
-# Event Related Functions
-### wc.event()
-- **Description:** creates a new event listener
-- **Setup:** wc.event(name, function)
-- **Aliases:** on, action
-- **Parts:** [ctx](https://github.com/paigeroid/willclient/wiki/Events#event-listening)
-<br>
-
-### wc.eventList
-- **Description:** Object with every custom event and it's Discord.JS version
-- **Setup:** wc.eventList
-- **Returns:** `Object`
-<br>
-
-### wc.buttonAction()
-- **Description:** event listener specifically for buttons
-- **Setup:** wc.buttonAction(function)
-- **Parts:** [ctx](https://github.com/paigeroid/willclient/wiki/Events#event-listening)
-<br>
-
-### wc.selectionAction()
-- **Description:** event listener specifically for selections
-- **Setup:** wc.selectionAction(function)
-- **Aliases:** selectMenuAction
-- **Parts:** [ctx](https://github.com/paigeroid/willclient/wiki/Events#event-listening)
-<br>
-
-### wc.rowAction()
-- **Description:** event listener specifically for action rows
-- **Setup:** wc.rowAction(function)
-- **Parts:** [ctx](https://github.com/paigeroid/willclient/wiki/Events#event-listening)
-<br>
