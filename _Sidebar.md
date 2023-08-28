@@ -20,6 +20,11 @@
 > [wc.rowAction()](https://github.com/paigeroid/willclient/wiki/wc.rowAction())<br>
 <br>
 
+> ### Cooldowns
+> [Command Cooldowns](https://github.com/paigeroid/willclient/wiki/Command-Cooldowns)<br>
+> [wc.setCooldown()](https://github.com/paigeroid/willclient/wiki/wc.setCooldown())<br>
+> [wc.removeCooldown()](https://github.com/paigeroid/willclient/wiki/wc.removeCooldown())<br>
+
 > ### Config
 > [wc.build()](https://github.com/paigeroid/willclient/wiki/wc.build())<br>
 > [wc.compile()](https://github.com/paigeroid/willclient/wiki/wc.compile())<br>
