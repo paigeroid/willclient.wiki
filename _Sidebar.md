@@ -24,6 +24,7 @@
 > [Basics](https://github.com/paigeroid/willclient/wiki/Cooldown-Basics)<br>
 > [wc.setCooldown()](https://github.com/paigeroid/willclient/wiki/wc.setCooldown())<br>
 > [wc.removeCooldown()](https://github.com/paigeroid/willclient/wiki/wc.removeCooldown())<br>
+<br>
 
 > ### Config
 > [wc.build()](https://github.com/paigeroid/willclient/wiki/wc.build())<br>
