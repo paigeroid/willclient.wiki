@@ -18,3 +18,10 @@
 > [wc.buttonAction()](https://github.com/paigeroid/willclient/wiki/wc.buttonAction())<br>
 > [wc.selectionAction()](https://github.com/paigeroid/willclient/wiki/wc.selectionAction())<br>
 > [wc.rowAction()](https://github.com/paigeroid/willclient/wiki/wc.rowAction())<br>
+<br>
+
+> ### Config
+> [wc.build()](https://github.com/paigeroid/willclient/wiki/wc.build())<br>
+> [wc.compile()](https://github.com/paigeroid/willclient/wiki/wc.compile())<br>
+> [wc.addon()](https://github.com/paigeroid/willclient/wiki/wc.addon())<br>
+<br>
