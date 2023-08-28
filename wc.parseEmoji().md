@@ -2,7 +2,7 @@
 <br>
 
 ## Parameters
-- Emoji `String`: Emoji to parse
+- Emoji `String`: Raw emoji to parse
 <br>
 
 ## Emoji Info
