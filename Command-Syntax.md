@@ -27,7 +27,7 @@ client.on("messageCreate", (ctx) => {
 
 # Command Returns
 When a command is run it returns ctx (message context) and cmd (command info)<br>
-- ctx is the context of the command's message including things like the author, guild, channel, etc
+- ctx is the context of the command's message/interaction including things like the author, guild, channel, etc
 - cmd is the command's info such as name, aliases, arguments, cooldown, etc
 <br>
 
@@ -45,7 +45,7 @@ wc.command("say", (ctx, cmd) => {
 ```
 <br>
 
-# Adding Aliases
+# Adding Aliases (prefix only)
 Aliases are alternate names for the commands<br>
 For this example let's make an avatar command with the aliases as ["av"] when someone says "!av" in chat it should run the command
 ```js
