@@ -26,7 +26,7 @@
 ```js
 wc.parseEmoji("<:EmojiName:EmojiID>") // normal
 
-wc.parseEmoji("<:EmojiName:EmojiID>", "") // normal
+wc.parseEmoji("<:EmojiName:EmojiID>", "jpeg") // jpeg
 
 wc.parseEmoji("<a:EmojiName:EmojiID>") // animated
 ```
