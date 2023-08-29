@@ -2,8 +2,8 @@
 <br>
 
 ## Parameters
-- Name `String`: The name of the command 
-- Description `String`: A description of the command
+- Name `String`: The name of the command **(REQUIRED)**
+- Description `String`: A description of the command **(REQUIRED)**
 - Cooldown `String` or `Number`: Cooldown for the command, if number it defaults to seconds. ( 10 == "10s")
 - Options `Array`: Options for the command
 - Action `Function`: What is done when the command is ran
@@ -54,11 +54,15 @@ wc.slashCommand( {name: "name", description: "description"}, async (ctx, cmd) =>
     // action
 })
 
-wc.slashCommand( {name: "name", description: "description", cooldown: 10}, async (ctx, cmd) => {
+wc.slashCommand( {name: "name", desc: "description"}, async (ctx, cmd) => {
     // action
 })
 
-wc.slashCommand( {name: "name", description: "description", cooldown: "10s"}, async (ctx, cmd) => {
+wc.slashCommand( {name: "name", desc: "description", cooldown: 10}, async (ctx, cmd) => {
+    // action
+})
+
+wc.slashCommand( {name: "name", desc: "description", cooldown: "10s"}, async (ctx, cmd) => {
     // action
 })
 ```
@@ -86,7 +90,7 @@ wc.slashCommand({ name: "say", desc: "Sends what you enter", options: options}, 
 ```
 !avatar command
 ```js
-wc.slashCommand( {name: "avatar"}, async (ctx, cmd) => {
+wc.slashCommand("avatar", "Sends a user's avatar", async (ctx, cmd) => {
     // if there is no argument it defaults to the message author
     let user = await wc.fetchUser(cmd.args[0]);
 
@@ -95,7 +99,7 @@ wc.slashCommand( {name: "avatar"}, async (ctx, cmd) => {
 ```
 !avatar command (with cooldown)
 ```js
-wc.command( {name: "avatar", cooldown: "3s"}, async (ctx, cmd) => {
+wc.command( {name: "avatar", desc: "Sends a user's avatar", cooldown: "3s"}, async (ctx, cmd) => {
     if (cmd.onCooldown) return wc.reply("Command is on cooldown!", { ephemeral: true });
     
     // if there is no argument it defaults to the message author
