@@ -54,7 +54,7 @@
     name: String,
     description: String,
     required: Boolean,
-    type: String
+    type: String || Number
 }
 ```
 <br>
