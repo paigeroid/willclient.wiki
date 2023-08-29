@@ -86,7 +86,7 @@ await wc.slashCommand( {name: "name", desc: "description", cooldown: "10s"}, asy
 ## Examples
 !ping command
 ```js
-wc.slashCommand("ping", "Replies with pong!", async (ctx) => {
+await wc.slashCommand("ping", "Replies with pong!", async (ctx) => {
     ctx.reply("pong!");
 });
 ```
