@@ -61,23 +61,23 @@
 
 ## Setup
 ```js
-wc.slashCommand("name", "description", async (ctx, cmd) => {
+await wc.slashCommand("name", "description", async (ctx, cmd) => {
     // action
 })
 
-wc.slashCommand( {name: "name", description: "description"}, async (ctx, cmd) => {
+await wc.slashCommand( {name: "name", description: "description"}, async (ctx, cmd) => {
     // action
 })
 
-wc.slashCommand( {name: "name", desc: "description"}, async (ctx, cmd) => {
+await wc.slashCommand( {name: "name", desc: "description"}, async (ctx, cmd) => {
     // action
 })
 
-wc.slashCommand( {name: "name", desc: "description", cooldown: 10}, async (ctx, cmd) => {
+await wc.slashCommand( {name: "name", desc: "description", cooldown: 10}, async (ctx, cmd) => {
     // action
 })
 
-wc.slashCommand( {name: "name", desc: "description", cooldown: "10s"}, async (ctx, cmd) => {
+await wc.slashCommand( {name: "name", desc: "description", cooldown: "10s"}, async (ctx, cmd) => {
     // action
 })
 ```
@@ -99,13 +99,13 @@ let options = [{
     required: true
 }]
 
-wc.slashCommand({ name: "say", desc: "Sends what you enter", options: options}, async (ctx, cmd) => {
+await wc.slashCommand({ name: "say", desc: "Sends what you enter", options: options}, async (ctx, cmd) => {
     ctx.channel.send(cmd.args[0].value)
 });
 ```
 !avatar command
 ```js
-wc.slashCommand("avatar", "Sends a user's avatar", async (ctx, cmd) => {
+await wc.slashCommand("avatar", "Sends a user's avatar", async (ctx, cmd) => {
     // if there is no argument it defaults to the message author
     let user = await wc.fetchUser(cmd.args[0]);
 
@@ -114,7 +114,7 @@ wc.slashCommand("avatar", "Sends a user's avatar", async (ctx, cmd) => {
 ```
 !avatar command (with cooldown)
 ```js
-wc.command( {name: "avatar", desc: "Sends a user's avatar", cooldown: "3s"}, async (ctx, cmd) => {
+await wc.command( {name: "avatar", desc: "Sends a user's avatar", cooldown: "3s"}, async (ctx, cmd) => {
     if (cmd.onCooldown) return wc.reply("Command is on cooldown!", { ephemeral: true });
     
     // if there is no argument it defaults to the message author
