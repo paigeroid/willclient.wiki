@@ -68,7 +68,7 @@
 | channel           | None                             | 7    |
 | roles             | None                             | 8    |
 | mentionable       | • mention                        | 9    |
-| number            | • number                         | 10   |
+| number            | • num                            | 10   |
 | attachment        | • file                           | 11   |
 <br>
 
