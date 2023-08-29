@@ -106,24 +106,43 @@ await wc.slashCommand("ping", "Replies with pong!", async (ctx) => {
 !say command
 ```js
 let options = [{
-    name: "Text",
+    name: "text",
     desc: "What it sends",
     type: "string",
     required: true
 }]
 
-await wc.slashCommand({ name: "say", desc: "Sends what you enter", options: options}, async (ctx, cmd) => {
-    ctx.channel.send(cmd.args[0].value)
-});
+async function action(ctx, cmd) {
+	ctx.channel.send(cmd.args[0].value)
+
+	wc.reply(`Well said!`, { ephemeral: true })
+}
+
+(async () => {
+	await wc.slashCommand({ name: "say", desc: "Sends what you enter", options: options}, action);
+})()
 ```
 !avatar command
 ```js
-await wc.slashCommand("avatar", "Sends a user's avatar", async (ctx, cmd) => {
-    // if there is no argument it defaults to the message author
-    let user = await wc.fetchUser(cmd.args[0]);
+let options = [
+	{
+		name: "user",
+		description: "user to get",
+		type: "user"
+	}
+]
 
-    return ctx.reply(wc.user.avatar(user));
-});
+async function action(ctx, cmd) {
+	console.log("avatar")
+
+	let user = (cmd.args[0]) ? cmd.args[0].value : ctx.user
+
+	await ctx.reply(wc.user.avatar(user))
+}
+
+(async () => {
+	await wc.slashCommand({ name: "avatar", desc: "Sends a user's avatar", options: options}, action);	
+})()
 ```
 !avatar command (with cooldown)
 ```js
