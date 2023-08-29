@@ -3,13 +3,14 @@
 
 ## Parameters
 - Emoji `String`: Raw emoji to parse
+- ?File Type `String`: File type for the URL (defaults to png or gif)
 <br>
 
 ## Emoji Info
 - Name `String`: Name of the emoji
 - ID `String`: ID of the emoji
 - Animated `Boolean`: If the emoji is animated or not
-- URL `String`: Image URL for the emoji (gif if animated png if not)
+- URL `String`: Image URL for the emoji
 ```js
 {
     name: "EmojiName",
@@ -24,6 +25,8 @@
 ## Setup
 ```js
 wc.parseEmoji("<:EmojiName:EmojiID>") // normal
+
+wc.parseEmoji("<:EmojiName:EmojiID>", "") // normal
 
 wc.parseEmoji("<a:EmojiName:EmojiID>") // animated
 ```
