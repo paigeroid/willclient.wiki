@@ -9,16 +9,15 @@
 <br>
 
 ## Parts
-- ctx `Message` or `Interaction`: Context of the command's message or interaction
+- ctx `Message`: Context of the command's message
 - cmd `Command`: Info about the command like name, arguments, cooldown, etc
 ```js
 {
-    ctx: Message/Interaction, // message or interaction for the command
+    ctx: Message, // message for the command
 
     cmd: {
         name: String, // command name
-        description: String, // command description (slash commands only)
-        aliases: Array, // command aliases (prefix commands only)
+        aliases: Array, // command aliases
         args: Array, // command arguments
         data: Function, // action the command does
 
