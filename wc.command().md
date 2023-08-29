@@ -31,6 +31,7 @@
         cooldownType: String // type of cooldown
     }
 }
+```
 <br>
 
 ## Parameters
