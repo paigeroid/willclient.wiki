@@ -5,11 +5,13 @@
 - Name `String`: The name of the command 
 - Description `String`: A description of the command
 - Cooldown `String` or `Number`: Cooldown for the command, if number it defaults to seconds. ( 10 == "10s")
+- Options ``: Options for the command
 - Action `Function`: What is done when the command is ran
+- NSFW `Boolean`: If the command is NSFW or not
 <br>
 
 ## Parts
-- ctx `Message`: Context of the command's interaction
+- ctx `Interaction`: Context of the command's interaction
 - cmd `Command`: Info about the command like name, arguments, cooldown, etc
 ```js
 {
@@ -18,6 +20,8 @@
     cmd: {
         name: String, // command name
         description: String, // command description
+        options: // command options
+        nsfw: Boolean, // if the command is nsfw or not
         args: Array, // command arguments
         data: Function, // action the command does
 
