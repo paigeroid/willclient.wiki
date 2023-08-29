@@ -9,7 +9,7 @@
 <br>
 
 ## Parts
-- ctx `Message`: Context of the command's message
+- ctx `Message` or `Interaction`: Context of the command's message or interaction
 - cmd `Command`: Info about the command like name, arguments, cooldown, etc
 ```js
 {
