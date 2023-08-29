@@ -44,6 +44,21 @@
 ```
 <br>
 
+## Options
+- Name `String`: Name of the option
+- Description `String`: Description of the option
+- Required `Boolean`: If the option is required or not
+- Type `String` or `Number`: Type of the option
+```js
+{
+    name: String,
+    description: String,
+    required: Boolean,
+    type: String
+}
+```
+<br>
+
 ## Setup
 ```js
 wc.slashCommand("name", "description", async (ctx, cmd) => {
