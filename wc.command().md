@@ -6,13 +6,14 @@
 - cmd `Command`: Info about the command like name, arguments, cooldown, etc
 ```js
 {
-    ctx: Message,
+    ctx: Message/Interaction, // message or interaction for the command
 
     cmd: {
-        name: String,
-        aliases: Array,
-        args: Array,
-        data: Function, // what the command does
+        name: String, // command name
+        description: String, // command description (slash commands only)
+        aliases: Array, // command aliases (prefix commands only)
+        args: Array, // command arguments
+        data: Function, // action the command does
 
         cooldown: {
             data: Set, // stores the users on cooldown
