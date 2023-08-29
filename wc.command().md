@@ -4,6 +4,32 @@
 ## Parts
 - ctx `Message`: Context of the command's message
 - cmd `Command`: Info about the command like name, arguments, cooldown, etc
+```js
+{
+    ctx: Message,
+
+    cmd: {
+        name: String,
+        aliases: Array,
+        args: Array,
+        data: Function, // what the command does
+
+        cooldown: {
+            data: Set, // stores the users on cooldown
+            active: Boolean, // if the cooldown is active
+            time: Number, // how long the cooldown is
+
+            relative: String, // relative unix timestamp
+            raw: Number, // raw unix timestamp
+
+            handle: Function, // handler
+            fetch: Function // fetcher
+        },
+
+        onCooldown: Boolean, // if the command is on cooldown
+        cooldownType: String // type of cooldown
+    }
+}
 <br>
 
 ## Parameters
