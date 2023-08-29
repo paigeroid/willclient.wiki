@@ -5,7 +5,7 @@
 - Name `String`: The name of the command 
 - Description `String`: A description of the command
 - Cooldown `String` or `Number`: Cooldown for the command, if number it defaults to seconds. ( 10 == "10s")
-- Options ``: Options for the command
+- Options `Array`: Options for the command
 - Action `Function`: What is done when the command is ran
 - NSFW `Boolean`: If the command is NSFW or not
 <br>
@@ -18,9 +18,9 @@
     ctx: Interaction, // interaction for the command
 
     cmd: {
-        name: String, // command name
-        description: String, // command description
-        options: // command options
+        name: String, // command name (required)
+        description: String, // command description (required)
+        options: Array, // command options
         nsfw: Boolean, // if the command is nsfw or not
         args: Array, // command arguments
         data: Function, // action the command does
@@ -46,11 +46,7 @@
 
 ## Setup
 ```js
-wc.slashCommand("name", async (ctx, cmd) => {
-    // action
-})
-
-wc.slashCommand( {name: "name"}, async (ctx, cmd) => {
+wc.slashCommand("name", "description", async (ctx, cmd) => {
     // action
 })
 
@@ -58,11 +54,11 @@ wc.slashCommand( {name: "name", description: "description"}, async (ctx, cmd) =>
     // action
 })
 
-wc.slashCommand( {name: "name", cooldown: 10}, async (ctx, cmd) => {
+wc.slashCommand( {name: "name", description: "description", cooldown: 10}, async (ctx, cmd) => {
     // action
 })
 
-wc.slashCommand( {name: "name", cooldown: "10s"}, async (ctx, cmd) => {
+wc.slashCommand( {name: "name", description: "description", cooldown: "10s"}, async (ctx, cmd) => {
     // action
 })
 ```
@@ -71,18 +67,21 @@ wc.slashCommand( {name: "name", cooldown: "10s"}, async (ctx, cmd) => {
 ## Examples
 !ping command
 ```js
-wc.slashCommand("ping", async (ctx) => {
+wc.slashCommand("ping", "Replies with pong!", async (ctx) => {
     ctx.reply("pong!");
 });
 ```
 !say command
 ```js
-wc.command("say", async (ctx, cmd) => {
-    console.log(cmd.args[0]); // "arguments"
-    console.log(cmd.args[1]); // "are"
-    console.log(cmd.args[cmd.args.length-1]); // "thing!"
+let options = [{
+    name: "Text",
+    desc: "What it sends",
+    type: "string",
+    required: true
+}]
 
-    ctx.channel.send(cmd.args.join(" ")); // sends "arguments are a thing!"
+wc.slashCommand({ name: "say", desc: "Sends what you enter", options: options}, async (ctx, cmd) => {
+    ctx.channel.send(cmd.args[0].value)
 });
 ```
 !avatar command
