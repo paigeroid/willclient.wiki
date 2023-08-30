@@ -18,6 +18,7 @@
 > [Basics](https://github.com/paigeroid/willclient/wiki/Event-Basics)<br>
 > [wc.event()](https://github.com/paigeroid/willclient/wiki/wc.event())<br>
 > [wc.eventList](https://github.com/paigeroid/willclient/wiki/wc.eventList)<br>
+> [wc.commandAction()](https://github.com/paigeroid/willclient/wiki/wc.commandAction())<br>
 > [wc.buttonAction()](https://github.com/paigeroid/willclient/wiki/wc.buttonAction())<br>
 > [wc.selectionAction()](https://github.com/paigeroid/willclient/wiki/wc.selectionAction())<br>
 > [wc.rowAction()](https://github.com/paigeroid/willclient/wiki/wc.rowAction())<br>
