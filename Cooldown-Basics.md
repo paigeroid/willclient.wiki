@@ -13,15 +13,13 @@ global cooldowns are cooldowns that apply to all commands that don't already hav
 // command has no cooldown
 wc.command("a", action)
 
+
 // command has a cooldown so the global cooldown isn't applied
 wc.command({ name: "b", cooldown: "10s"}, action)
 
+
 // sets the global cooldown to 5 seconds
 wc.setCooldown("5s")
-
-// or
-
-wc.setCooldown(5)
 ```
 <br>
 
