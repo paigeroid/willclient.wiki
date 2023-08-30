@@ -4,7 +4,7 @@
 ## Parameters
 - Name `String`: The name of the command **(REQUIRED)**
 - Description `String`: A description of the command **(REQUIRED)**
-- Cooldown `String` or `Number`: Cooldown for the command, if number it defaults to seconds. ( 10 == "10s")
+- Cooldown `String` or `Number`: Cooldown for the command, if number it defaults to seconds. ( 10 == "10s" )
 - Options `Array`: Options for the command
 - Action `Function`: What is done when the command is ran
 - NSFW `Boolean`: If the command is NSFW or not
