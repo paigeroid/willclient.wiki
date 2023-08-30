@@ -14,6 +14,18 @@
 wc.buttonAction( async (ctx) => {
     // action
 })
+
+wc.event( "button", async (ctx) => {
+    // action
+})
+
+wc.event( "buttonPress", async (ctx) => {
+    // action
+})
+
+wc.event( "buttonPressed", async (ctx) => {
+    // action
+})
 ```
 <br>
 
