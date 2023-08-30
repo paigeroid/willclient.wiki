@@ -99,11 +99,9 @@ wc.slashCommand( {name: "name", desc: "description", cooldown: "10s"}, async (ct
 ## Examples
 !ping command
 ```js
-async function action(ctx, cmd) {
-	ctx.reply("pong!")
-}
-
-wc.slashCommand( name: "ping", desc: "Replies with pong!", action );
+wc.slashCommand("ping", "Replies with pong!", async (ctx, cmd) => {
+    ctx.reply("Pong!");
+});
 ```
 !say command
 ```js
