@@ -1,5 +1,5 @@
 Cooldowns can either be from specific commands or global if you set a global cooldown
-<br>
+<br><br>
 
 ## Parts
 - onCooldown `Boolean`: If the command is on cooldown or not for the user
