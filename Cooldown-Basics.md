@@ -18,7 +18,7 @@ Cooldowns can either be from specific commands or global if you set a global coo
 ```js
 {
     onCooldown: Boolean, // if the command is on cooldown
-    cooldownType: String, type of cooldown
+    cooldownType: String, // type of cooldown
 
     cooldown: {
         data: Set, // stores the users on cooldown
