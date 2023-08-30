@@ -128,21 +128,19 @@ async function action(ctx, cmd) {
 ```
 !avatar command
 ```js
+async function action(ctx, cmd) {
+	let user = (cmd.args[0]) ? await wc.fetchUser(cmd.args[0].value) : ctx.user
+
+	await ctx.reply(wc.user.avatar(user))
+};
+
 let options = [
 	{
 		name: "user",
 		description: "user to get",
 		type: "user"
 	}
-]
-
-async function action(ctx, cmd) {
-	console.log("avatar")
-
-	let user = (cmd.args[0]) ? cmd.args[0].value : ctx.user
-
-	await ctx.reply(wc.user.avatar(user))
-}
+];
 
 (async () => {
 	await wc.slashCommand({ name: "avatar", desc: "Sends a user's avatar", options: options}, action);	
@@ -150,12 +148,23 @@ async function action(ctx, cmd) {
 ```
 !avatar command (with cooldown)
 ```js
-await wc.command( {name: "avatar", desc: "Sends a user's avatar", cooldown: "3s"}, async (ctx, cmd) => {
-    if (cmd.onCooldown) return wc.reply("Command is on cooldown!", { ephemeral: true });
-    
-    // if there is no argument it defaults to the message author
-    let user = await wc.fetchUser(cmd.args[0]);
+async function action(ctx, cmd) {
+	if (cmd.onCooldown) wc.reply("on cooldown!", { ephemeral: true });
 
-    return ctx.reply(wc.user.avatar(user));
-});
+	let user = (cmd.args[0]) ? await wc.fetchUser(cmd.args[0].value) : ctx.user
+
+	await ctx.reply(wc.user.avatar(user))
+};
+
+let options = [
+	{
+		name: "user",
+		description: "user to get",
+		type: "user"
+	}
+];
+
+(async () => {
+	await wc.slashCommand({ name: "avatar", desc: "Sends a user's avatar", options: options, cooldown: "5s"}, action);	
+})()
 ```
