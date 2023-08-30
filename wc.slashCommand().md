@@ -141,7 +141,7 @@ wc.slashCommand({ name: "avatar", desc: "Sends a user's avatar", options: option
 !avatar command (with cooldown)
 ```js
 async function action(ctx, cmd) {
-	if (cmd.onCooldown) wc.reply("on cooldown!", { ephemeral: true });
+	if (cmd.onCooldown) return wc.reply("Command is on cooldown!", { ephemeral: true });
 
 	let user = (cmd.args[0]) ? await wc.fetchUser(cmd.args[0].value) : ctx.user
 
