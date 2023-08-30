@@ -105,18 +105,18 @@ wc.slashCommand("ping", "Replies with pong!", async (ctx, cmd) => {
 ```
 !say command
 ```js
+async function action(ctx, cmd) {
+	ctx.channel.send(cmd.args[0].value)
+
+	wc.reply(`Well said!`, { ephemeral: true })
+};
+
 let options = [{
     name: "text",
     desc: "What it sends",
     type: "string",
     required: true
-}]
-
-async function action(ctx, cmd) {
-	ctx.channel.send(cmd.args[0].value)
-
-	wc.reply(`Well said!`, { ephemeral: true })
-}
+}];
 
 wc.slashCommand({ name: "say", desc: "Sends what you enter", options: options}, action);
 ```
