@@ -74,23 +74,23 @@
 
 ## Setup
 ```js
-await wc.slashCommand("name", "description", async (ctx, cmd) => {
+wc.slashCommand("name", "description", async (ctx, cmd) => {
     // action
 })
 
-await wc.slashCommand( {name: "name", description: "description"}, async (ctx, cmd) => {
+wc.slashCommand( {name: "name", description: "description"}, async (ctx, cmd) => {
     // action
 })
 
-await wc.slashCommand( {name: "name", desc: "description"}, async (ctx, cmd) => {
+wc.slashCommand( {name: "name", desc: "description"}, async (ctx, cmd) => {
     // action
 })
 
-await wc.slashCommand( {name: "name", desc: "description", cooldown: 10}, async (ctx, cmd) => {
+wc.slashCommand( {name: "name", desc: "description", cooldown: 10}, async (ctx, cmd) => {
     // action
 })
 
-await wc.slashCommand( {name: "name", desc: "description", cooldown: "10s"}, async (ctx, cmd) => {
+wc.slashCommand( {name: "name", desc: "description", cooldown: "10s"}, async (ctx, cmd) => {
     // action
 })
 ```
@@ -103,9 +103,7 @@ async function action(ctx, cmd) {
 	ctx.reply("pong!")
 }
 
-(async () => {
-	await wc.slashCommand( name: "ping", desc: "Replies with pong!", action );	
-})()
+wc.slashCommand( name: "ping", desc: "Replies with pong!", action );
 ```
 !say command
 ```js
@@ -122,9 +120,7 @@ async function action(ctx, cmd) {
 	wc.reply(`Well said!`, { ephemeral: true })
 }
 
-(async () => {
-	await wc.slashCommand({ name: "say", desc: "Sends what you enter", options: options}, action);
-})()
+wc.slashCommand({ name: "say", desc: "Sends what you enter", options: options}, action);
 ```
 !avatar command
 ```js
@@ -142,9 +138,7 @@ let options = [
 	}
 ];
 
-(async () => {
-	await wc.slashCommand({ name: "avatar", desc: "Sends a user's avatar", options: options}, action);	
-})()
+wc.slashCommand({ name: "avatar", desc: "Sends a user's avatar", options: options}, action);
 ```
 !avatar command (with cooldown)
 ```js
@@ -164,7 +158,5 @@ let options = [
 	}
 ];
 
-(async () => {
-	await wc.slashCommand({ name: "avatar", desc: "Sends a user's avatar", options: options, cooldown: "5s"}, action);	
-})()
+wc.slashCommand({ name: "avatar", desc: "Sends a user's avatar", options: options, cooldown: "5s"}, action);
 ```
