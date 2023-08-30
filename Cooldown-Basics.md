@@ -11,19 +11,26 @@ Cooldowns can either be from specific commands or global if you set a global coo
 - data `Set`: Where users on cooldown are stored
 - active `Boolean`: If the cooldown is active or not
 - time `Number`: How long the cooldown is in seconds
+- relative `String`: A relative unix timestamp for the cooldown time
+- raw `Number`: A rqw 
 - handle `Function`: Adds users to the cooldown
 - fetch `Function`: Checks if a user is on cooldown or not
 ```js
 {
-    onCooldown: Boolean,
-    cooldownType: String,
+    onCooldown: Boolean, // if the command is on cooldown
+    cooldownType: String, type of cooldown
+
     cooldown: {
-        data: Set,
-        active: Boolean,
-        time: Number,
-        handle: Function,
-        fetch: Function
-    }
+        data: Set, // stores the users on cooldown
+        active: Boolean, // if the cooldown is active
+        time: Number, // how long the cooldown is
+
+        relative: String, // relative unix timestamp
+        raw: Number, // raw unix timestamp
+
+        handle: Function, // handler
+        fetch: Function // fetcher
+    },
 
 }
 ```
