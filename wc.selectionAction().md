@@ -14,6 +14,38 @@
 wc.selectionAction( async (ctx) => {
     // action
 })
+
+wc.event( "selection", async (ctx) => {
+    // action
+})
+
+wc.event( "select", async (ctx) => {
+    // action
+})
+
+wc.event( "selectMenu", async (ctx) => {
+    // action
+})
+
+wc.event( "submitSelection", async (ctx) => {
+    // action
+})
+
+wc.event( "submitSelectMenu", async (ctx) => {
+    // action
+})
+
+wc.event( "selectSubmit", async (ctx) => {
+    // action
+})
+
+wc.event( "selectMenuSubmit", async (ctx) => {
+    // action
+})
+
+wc.event( "selectionSubmit", async (ctx) => {
+    // action
+})
 ```
 <br>
 
