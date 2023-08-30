@@ -15,6 +15,14 @@
 wc.commandAction( async (ctx, cmd) => {
     // action
 })
+
+wc.event( "command", async (ctx, cmd) => {
+    // action
+})
+
+wc.event( "commandRan", async (ctx, cmd) => {
+    // action
+})
 ```
 <br>
 
