@@ -12,7 +12,7 @@ Cooldowns can either be from specific commands or global if you set a global coo
 - active `Boolean`: If the cooldown is active or not
 - time `Number`: How long the cooldown is in seconds
 - relative `String`: A relative unix timestamp for the cooldown time
-- raw `Number`: A rqw 
+- raw `Number`: A raw unix timestamp for the cooldown time
 - handle `Function`: Adds users to the cooldown
 - fetch `Function`: Checks if a user is on cooldown or not
 ```js
