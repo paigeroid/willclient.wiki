@@ -46,6 +46,7 @@
 
 > ### Cooldowns
 > [Basics](https://github.com/paigeroid/willclient/wiki/Cooldown-Basics)<br>
+> [Cooldown Event](https://github.com/paigeroid/willclient/wiki/Cooldown-Event)<br>
 > [wc.setCooldown()](https://github.com/paigeroid/willclient/wiki/wc.setCooldown())<br>
 > [wc.removeCooldown()](https://github.com/paigeroid/willclient/wiki/wc.removeCooldown())<br>
 <br>
