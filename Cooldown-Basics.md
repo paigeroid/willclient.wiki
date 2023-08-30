@@ -7,6 +7,28 @@ Cooldowns can either be from specific commands or global if you set a global coo
 - cooldown `Object`: Info about the cooldown
 <br>
 
+## Cooldown Properties
+- data `Set`: Where users on cooldown are stored
+- active `Boolean`: If the cooldown is active or not
+- time `Number`: How long the cooldown is in seconds
+- handle `Function`: Adds users to the cooldown
+- fetch `Function`: Checks if a user is on cooldown or not
+```js
+{
+    onCooldown: Boolean,
+    cooldownType: String,
+    cooldown: {
+        data: Set,
+        active: Boolean,
+        time: Number,
+        handle: Function,
+        fetch: Function
+    }
+
+}
+```
+<br>
+
 ## Global Cooldown
 global cooldowns are cooldowns that apply to all commands that don't already have cooldowns
 ```js
